@@ -1,0 +1,7773 @@
+[
+  {
+    "constituency": "gummidipoondi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Govindarajan T.J",
+        "party": "DMK",
+        "votes": 126452
+      },
+      {
+        "name": "Prakash M",
+        "party": "PMK",
+        "votes": 75514
+      },
+      {
+        "name": "Usha",
+        "party": "NTK",
+        "votes": 11701
+      },
+      {
+        "name": "Dilliy K.M",
+        "party": "DMDK",
+        "votes": 2576
+      },
+      {
+        "name": "Nagaraj S",
+        "party": "BSP",
+        "votes": 1038
+      }
+    ],
+    "winner": "Govindarajan T.J",
+    "winner_votes": 126452,
+    "runner_up": "Prakash M",
+    "runner_votes": 75514,
+    "margin": 50938
+  },
+  {
+    "constituency": "ponneri",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Durai. Chandrasekar",
+        "party": "INC",
+        "votes": 94528
+      },
+      {
+        "name": "Balaraman. P",
+        "party": "ADMK",
+        "votes": 84839
+      },
+      {
+        "name": "Maheswari. A",
+        "party": "NTK",
+        "votes": 19027
+      },
+      {
+        "name": "Desingurajan. D",
+        "party": "MNM",
+        "votes": 5394
+      },
+      {
+        "name": "Pon. Raja",
+        "party": "UNKNOWN",
+        "votes": 2832
+      }
+    ],
+    "winner": "Durai. Chandrasekar",
+    "winner_votes": 94528,
+    "runner_up": "Balaraman. P",
+    "runner_votes": 84839,
+    "margin": 9689
+  },
+  {
+    "constituency": "tiruttani",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Chandran",
+        "party": "DMK",
+        "votes": 120314
+      },
+      {
+        "name": "G.Hari",
+        "party": "ADMK",
+        "votes": 91061
+      },
+      {
+        "name": "L.Akila",
+        "party": "NTK",
+        "votes": 12007
+      },
+      {
+        "name": "D.Krishnamoorthi",
+        "party": "DMDK",
+        "votes": 3928
+      }
+    ],
+    "winner": "S.Chandran",
+    "winner_votes": 120314,
+    "runner_up": "G.Hari",
+    "runner_votes": 91061,
+    "margin": 29253
+  },
+  {
+    "constituency": "thiruvallur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Raajendran, V.G.",
+        "party": "DMK",
+        "votes": 107709
+      },
+      {
+        "name": "Ramanah, Be Vee",
+        "party": "ADMK",
+        "votes": 85008
+      },
+      {
+        "name": "Pasupathy, P.",
+        "party": "NTK",
+        "votes": 15028
+      },
+      {
+        "name": "Doss, D.",
+        "party": "BSP",
+        "votes": 2329
+      },
+      {
+        "name": "Guru, N.",
+        "party": "UNKNOWN",
+        "votes": 1077
+      }
+    ],
+    "winner": "Raajendran, V.G.",
+    "winner_votes": 107709,
+    "runner_up": "Ramanah, Be Vee",
+    "runner_votes": 85008,
+    "margin": 22701
+  },
+  {
+    "constituency": "poonamallee",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Krishnaswamy A",
+        "party": "DMK",
+        "votes": 149578
+      },
+      {
+        "name": "Rajamannar S X",
+        "party": "PMK",
+        "votes": 55468
+      },
+      {
+        "name": "Manimekalai A",
+        "party": "NTK",
+        "votes": 29871
+      },
+      {
+        "name": "Revathi Manimegalai J",
+        "party": "MNM",
+        "votes": 11927
+      },
+      {
+        "name": "Elumalai T.A.",
+        "party": "UNKNOWN",
+        "votes": 8805
+      }
+    ],
+    "winner": "Krishnaswamy A",
+    "winner_votes": 149578,
+    "runner_up": "Rajamannar S X",
+    "runner_votes": 55468,
+    "margin": 94110
+  },
+  {
+    "constituency": "avadi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Nasar S M",
+        "party": "DMK",
+        "votes": 150287
+      },
+      {
+        "name": "Pandiarajan K",
+        "party": "ADMK",
+        "votes": 95012
+      },
+      {
+        "name": "Vijayalakshmi G",
+        "party": "NTK",
+        "votes": 30087
+      },
+      {
+        "name": "Udhayakumar V",
+        "party": "MNM",
+        "votes": 17092
+      },
+      {
+        "name": "Sankar N M",
+        "party": "DMDK",
+        "votes": 1911
+      }
+    ],
+    "winner": "Nasar S M",
+    "winner_votes": 150287,
+    "runner_up": "Pandiarajan K",
+    "runner_votes": 95012,
+    "margin": 55275
+  },
+  {
+    "constituency": "maduravoyal",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ganapathy.K",
+        "party": "DMK",
+        "votes": 121298
+      },
+      {
+        "name": "Benjamin.P",
+        "party": "ADMK",
+        "votes": 89577
+      },
+      {
+        "name": "Padma Priya.S",
+        "party": "MNM",
+        "votes": 33401
+      },
+      {
+        "name": "Ganeshkumar.G",
+        "party": "NTK",
+        "votes": 21045
+      },
+      {
+        "name": "Lucky Murugan.E",
+        "party": "UNKNOWN",
+        "votes": 2660
+      }
+    ],
+    "winner": "Ganapathy.K",
+    "winner_votes": 121298,
+    "runner_up": "Benjamin.P",
+    "runner_votes": 89577,
+    "margin": 31721
+  },
+  {
+    "constituency": "ambattur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Joseph Samuel",
+        "party": "DMK",
+        "votes": 114554
+      },
+      {
+        "name": "V Alexander",
+        "party": "ADMK",
+        "votes": 72408
+      },
+      {
+        "name": "R Anbu Thenarasan",
+        "party": "NTK",
+        "votes": 22701
+      },
+      {
+        "name": "S Vaitheswaran",
+        "party": "MNM",
+        "votes": 22370
+      },
+      {
+        "name": "S Vedhachalam",
+        "party": "UNKNOWN",
+        "votes": 2631
+      }
+    ],
+    "winner": "Joseph Samuel",
+    "winner_votes": 114554,
+    "runner_up": "V Alexander",
+    "runner_votes": 72408,
+    "margin": 42146
+  },
+  {
+    "constituency": "madavaram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sudharsanam. S",
+        "party": "DMK",
+        "votes": 151485
+      },
+      {
+        "name": "Moorthy. V",
+        "party": "ADMK",
+        "votes": 94414
+      },
+      {
+        "name": "Elumalai. R",
+        "party": "NTK",
+        "votes": 27453
+      },
+      {
+        "name": "Ramesh",
+        "party": "MNM",
+        "votes": 15877
+      },
+      {
+        "name": "Dhakshnamoorthy. D",
+        "party": "UNKNOWN",
+        "votes": 7104
+      }
+    ],
+    "winner": "Sudharsanam. S",
+    "winner_votes": 151485,
+    "runner_up": "Moorthy. V",
+    "runner_votes": 94414,
+    "margin": 57071
+  },
+  {
+    "constituency": "thiruvottiyur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.P.Shankar",
+        "party": "DMK",
+        "votes": 88185
+      },
+      {
+        "name": "K.Kuppan",
+        "party": "ADMK",
+        "votes": 50524
+      },
+      {
+        "name": "Seeman",
+        "party": "NTK",
+        "votes": 48597
+      },
+      {
+        "name": "D.Mohan",
+        "party": "MNM",
+        "votes": 7053
+      },
+      {
+        "name": "M.Soundara Pandian",
+        "party": "UNKNOWN",
+        "votes": 1417
+      }
+    ],
+    "winner": "K.P.Shankar",
+    "winner_votes": 88185,
+    "runner_up": "K.Kuppan",
+    "runner_votes": 50524,
+    "margin": 37661
+  },
+  {
+    "constituency": "dr.radhakrishnan nagar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Raajesh.R.S.",
+        "party": "ADMK",
+        "votes": 53284
+      },
+      {
+        "name": "Gowrishankar . K",
+        "party": "NTK",
+        "votes": 20437
+      },
+      {
+        "name": "Fazil . A",
+        "party": "MNM",
+        "votes": 11198
+      },
+      {
+        "name": "Dr. Kalidas . P",
+        "party": "UNKNOWN",
+        "votes": 1852
+      }
+    ],
+    "winner": "Raajesh.R.S.",
+    "winner_votes": 53284,
+    "runner_up": "Gowrishankar . K",
+    "runner_votes": 20437,
+    "margin": 32847
+  },
+  {
+    "constituency": "perambur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Shekar. R.D",
+        "party": "DMK",
+        "votes": 105267
+      },
+      {
+        "name": "Dhanapalan N.R",
+        "party": "ADMK",
+        "votes": 50291
+      },
+      {
+        "name": "Merlin Suganthi. S",
+        "party": "NTK",
+        "votes": 19821
+      },
+      {
+        "name": "Ponnusamy. A",
+        "party": "MNM",
+        "votes": 17072
+      },
+      {
+        "name": "Lakshmi Narayanan. E",
+        "party": "UNKNOWN",
+        "votes": 4042
+      }
+    ],
+    "winner": "Shekar. R.D",
+    "winner_votes": 105267,
+    "runner_up": "Dhanapalan N.R",
+    "runner_votes": 50291,
+    "margin": 54976
+  },
+  {
+    "constituency": "kolathur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "M.K. Stalin",
+        "party": "DMK",
+        "votes": 105522
+      },
+      {
+        "name": "Aadirajaram",
+        "party": "ADMK",
+        "votes": 35138
+      },
+      {
+        "name": "A.Jagadish Kumar",
+        "party": "MNM",
+        "votes": 14210
+      },
+      {
+        "name": "Camilus Selva",
+        "party": "NTK",
+        "votes": 11304
+      },
+      {
+        "name": "Mjs.Jamal Mohamed Meera",
+        "party": "BSP",
+        "votes": 1295
+      }
+    ],
+    "winner": "M.K. Stalin",
+    "winner_votes": 105522,
+    "runner_up": "Aadirajaram",
+    "runner_votes": 35138,
+    "margin": 70384
+  },
+  {
+    "constituency": "villivakkam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "A . Vetriazhagan",
+        "party": "DMK",
+        "votes": 76127
+      },
+      {
+        "name": "J.C.D.Prabhakar",
+        "party": "ADMK",
+        "votes": 38890
+      },
+      {
+        "name": "Sriharan",
+        "party": "MNM",
+        "votes": 13364
+      },
+      {
+        "name": "R.Sridar",
+        "party": "NTK",
+        "votes": 10914
+      },
+      {
+        "name": "D.Subamangalam",
+        "party": "DMDK",
+        "votes": 1094
+      }
+    ],
+    "winner": "A . Vetriazhagan",
+    "winner_votes": 76127,
+    "runner_up": "J.C.D.Prabhakar",
+    "runner_votes": 38890,
+    "margin": 37237
+  },
+  {
+    "constituency": "thiru-vi-ka-nagar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sivakumar.P Alias Thayagamkavi",
+        "party": "DMK",
+        "votes": 81727
+      },
+      {
+        "name": "Kalyani.P.L",
+        "party": "ADMK",
+        "votes": 26714
+      },
+      {
+        "name": "Illavanji.Dr.R",
+        "party": "NTK",
+        "votes": 10921
+      },
+      {
+        "name": "Obath.S",
+        "party": "MNM",
+        "votes": 9710
+      },
+      {
+        "name": "Sekar.M.P",
+        "party": "DMDK",
+        "votes": 1787
+      }
+    ],
+    "winner": "Sivakumar.P Alias Thayagamkavi",
+    "winner_votes": 81727,
+    "runner_up": "Kalyani.P.L",
+    "runner_votes": 26714,
+    "margin": 55013
+  },
+  {
+    "constituency": "egmore",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "I.Paranthamen",
+        "party": "DMK",
+        "votes": 68832
+      },
+      {
+        "name": "B.John Pandian",
+        "party": "ADMK",
+        "votes": 30064
+      },
+      {
+        "name": "U. Priyadarsini",
+        "party": "MNM",
+        "votes": 9990
+      },
+      {
+        "name": "P.Geetha Lakshmi",
+        "party": "NTK",
+        "votes": 6276
+      },
+      {
+        "name": "T.Prabhu",
+        "party": "DMDK",
+        "votes": 1293
+      }
+    ],
+    "winner": "I.Paranthamen",
+    "winner_votes": 68832,
+    "runner_up": "B.John Pandian",
+    "runner_votes": 30064,
+    "margin": 38768
+  },
+  {
+    "constituency": "royapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Murthy.R.Idream",
+        "party": "DMK",
+        "votes": 64424
+      },
+      {
+        "name": "Jayakumar.D",
+        "party": "ADMK",
+        "votes": 36645
+      },
+      {
+        "name": "Gunasekaran.S",
+        "party": "MNM",
+        "votes": 8166
+      },
+      {
+        "name": "Kamali.S",
+        "party": "NTK",
+        "votes": 7953
+      },
+      {
+        "name": "Ramajayam.C",
+        "party": "UNKNOWN",
+        "votes": 1128
+      }
+    ],
+    "winner": "Murthy.R.Idream",
+    "winner_votes": 64424,
+    "runner_up": "Jayakumar.D",
+    "runner_votes": 36645,
+    "margin": 27779
+  },
+  {
+    "constituency": "harbour",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sekarbabu. P.K",
+        "party": "DMK",
+        "votes": 59317
+      },
+      {
+        "name": "Vinoj. P. Selvam",
+        "party": "BJP",
+        "votes": 32043
+      },
+      {
+        "name": "Ramesh. A",
+        "party": "MNM",
+        "votes": 3763
+      },
+      {
+        "name": "Ahamed Fazil. M",
+        "party": "NTK",
+        "votes": 3357
+      }
+    ],
+    "winner": "Sekarbabu. P.K",
+    "winner_votes": 59317,
+    "runner_up": "Vinoj. P. Selvam",
+    "runner_votes": 32043,
+    "margin": 27274
+  },
+  {
+    "constituency": "chepauk-thiruvallikeni",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Udhayanidhi Stalin",
+        "party": "DMK",
+        "votes": 93285
+      },
+      {
+        "name": "Kassali A.V.A",
+        "party": "PMK",
+        "votes": 23930
+      },
+      {
+        "name": "Jayasimmaraja S M",
+        "party": "NTK",
+        "votes": 9193
+      },
+      {
+        "name": "Mohammed Idris K",
+        "party": "IJK",
+        "votes": 4096
+      },
+      {
+        "name": "Rajendran L",
+        "party": "UNKNOWN",
+        "votes": 1873
+      }
+    ],
+    "winner": "Udhayanidhi Stalin",
+    "winner_votes": 93285,
+    "runner_up": "Kassali A.V.A",
+    "runner_votes": 23930,
+    "margin": 69355
+  },
+  {
+    "constituency": "thousand lights",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ezhilan N",
+        "party": "DMK",
+        "votes": 71867
+      },
+      {
+        "name": "Kushboo Sundar",
+        "party": "BJP",
+        "votes": 39405
+      },
+      {
+        "name": "K M Shariff",
+        "party": "MNM",
+        "votes": 11791
+      },
+      {
+        "name": "Sherine Aj",
+        "party": "NTK",
+        "votes": 8884
+      },
+      {
+        "name": "Vaidhyanathan N",
+        "party": "UNKNOWN",
+        "votes": 1155
+      }
+    ],
+    "winner": "Ezhilan N",
+    "winner_votes": 71867,
+    "runner_up": "Kushboo Sundar",
+    "runner_votes": 39405,
+    "margin": 32462
+  },
+  {
+    "constituency": "anna nagar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "M.K. Mohan",
+        "party": "DMK",
+        "votes": 80054
+      },
+      {
+        "name": "S. Gokula Indira",
+        "party": "ADMK",
+        "votes": 52609
+      },
+      {
+        "name": "V. Ponraj",
+        "party": "MNM",
+        "votes": 17522
+      }
+    ],
+    "winner": "M.K. Mohan",
+    "winner_votes": 80054,
+    "runner_up": "S. Gokula Indira",
+    "runner_votes": 52609,
+    "margin": 27445
+  },
+  {
+    "constituency": "virugampakkam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Amv.Prabhakara Raja",
+        "party": "DMK",
+        "votes": 74351
+      },
+      {
+        "name": "Virugai V.N.Ravi",
+        "party": "ADMK",
+        "votes": 55984
+      },
+      {
+        "name": "Senegan",
+        "party": "MNM",
+        "votes": 16939
+      },
+      {
+        "name": "T.S.Rajendran",
+        "party": "NTK",
+        "votes": 10185
+      },
+      {
+        "name": "B.Parthasarathy",
+        "party": "DMDK",
+        "votes": 1585
+      }
+    ],
+    "winner": "Amv.Prabhakara Raja",
+    "winner_votes": 74351,
+    "runner_up": "Virugai V.N.Ravi",
+    "runner_votes": 55984,
+    "margin": 18367
+  },
+  {
+    "constituency": "saidapet",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Subramanian. Ma",
+        "party": "DMK",
+        "votes": 80194
+      },
+      {
+        "name": "Saidai Duraisamy",
+        "party": "ADMK",
+        "votes": 50786
+      },
+      {
+        "name": "Snegapriya",
+        "party": "MNM",
+        "votes": 13454
+      },
+      {
+        "name": "Suresh Kumar. B",
+        "party": "NTK",
+        "votes": 10717
+      },
+      {
+        "name": "Senthamizhan. G",
+        "party": "UNKNOWN",
+        "votes": 2081
+      }
+    ],
+    "winner": "Subramanian. Ma",
+    "winner_votes": 80194,
+    "runner_up": "Saidai Duraisamy",
+    "runner_votes": 50786,
+    "margin": 29408
+  },
+  {
+    "constituency": "thiyagarayanagar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Karunanithi J",
+        "party": "DMK",
+        "votes": 56035
+      },
+      {
+        "name": "Sathiyanaarayanan B",
+        "party": "ADMK",
+        "votes": 55898
+      },
+      {
+        "name": "Karuppiah Pala",
+        "party": "MNM",
+        "votes": 14567
+      },
+      {
+        "name": "Sivasankari S",
+        "party": "NTK",
+        "votes": 8284
+      }
+    ],
+    "winner": "Karunanithi J",
+    "winner_votes": 56035,
+    "runner_up": "Sathiyanaarayanan B",
+    "runner_votes": 55898,
+    "margin": 137
+  },
+  {
+    "constituency": "mylapore",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Velu.Dha",
+        "party": "DMK",
+        "votes": 68392
+      },
+      {
+        "name": "Nataraj.R",
+        "party": "ADMK",
+        "votes": 55759
+      },
+      {
+        "name": "Sripriya",
+        "party": "MNM",
+        "votes": 14904
+      },
+      {
+        "name": "Mahalakshmi.K",
+        "party": "NTK",
+        "votes": 10124
+      },
+      {
+        "name": "Karthick.D",
+        "party": "UNKNOWN",
+        "votes": 1118
+      }
+    ],
+    "winner": "Velu.Dha",
+    "winner_votes": 68392,
+    "runner_up": "Nataraj.R",
+    "runner_votes": 55759,
+    "margin": 12633
+  },
+  {
+    "constituency": "velachery",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Jmh.Aassan Maulaana",
+        "party": "INC",
+        "votes": 68493
+      },
+      {
+        "name": "M.K.Ashok",
+        "party": "ADMK",
+        "votes": 64141
+      },
+      {
+        "name": "Dr. Santhosh Babu Ias (Retd)",
+        "party": "MNM",
+        "votes": 23072
+      },
+      {
+        "name": "M.Keerthana",
+        "party": "NTK",
+        "votes": 14171
+      },
+      {
+        "name": "M.Chandrabose",
+        "party": "UNKNOWN",
+        "votes": 1977
+      }
+    ],
+    "winner": "Jmh.Aassan Maulaana",
+    "winner_votes": 68493,
+    "runner_up": "M.K.Ashok",
+    "runner_votes": 64141,
+    "margin": 4352
+  },
+  {
+    "constituency": "shozhinganallur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Aravindramesh",
+        "party": "DMK",
+        "votes": 171558
+      },
+      {
+        "name": "K.P.Kandan",
+        "party": "ADMK",
+        "votes": 136153
+      },
+      {
+        "name": "S.Michael",
+        "party": "NTK",
+        "votes": 38872
+      },
+      {
+        "name": "Rajiv Kumar",
+        "party": "MNM",
+        "votes": 30284
+      },
+      {
+        "name": "R.Murugan",
+        "party": "DMDK",
+        "votes": 3912
+      }
+    ],
+    "winner": "S.Aravindramesh",
+    "winner_votes": 171558,
+    "runner_up": "K.P.Kandan",
+    "runner_votes": 136153,
+    "margin": 35405
+  },
+  {
+    "constituency": "alandur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "T.M.Anbarasan",
+        "party": "DMK",
+        "votes": 116785
+      },
+      {
+        "name": "B.Valarmathi",
+        "party": "ADMK",
+        "votes": 76214
+      },
+      {
+        "name": "Sarathbabu",
+        "party": "MNM",
+        "votes": 21139
+      },
+      {
+        "name": "Dr.R.Karthikeyan",
+        "party": "NTK",
+        "votes": 16522
+      },
+      {
+        "name": "M Mohammed Thameem Ansari",
+        "party": "UNKNOWN",
+        "votes": 1770
+      }
+    ],
+    "winner": "T.M.Anbarasan",
+    "winner_votes": 116785,
+    "runner_up": "B.Valarmathi",
+    "runner_votes": 76214,
+    "margin": 40571
+  },
+  {
+    "constituency": "sriperumbudur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Selvaperunthagai",
+        "party": "INC",
+        "votes": 115353
+      },
+      {
+        "name": "Palani",
+        "party": "ADMK",
+        "votes": 104474
+      },
+      {
+        "name": "Pushparaj",
+        "party": "NTK",
+        "votes": 22034
+      },
+      {
+        "name": "Thanigaivel",
+        "party": "MNM",
+        "votes": 8870
+      },
+      {
+        "name": "Vairamuthu",
+        "party": "IND",
+        "votes": 6340
+      }
+    ],
+    "winner": "Selvaperunthagai",
+    "winner_votes": 115353,
+    "runner_up": "Palani",
+    "runner_votes": 104474,
+    "margin": 10879
+  },
+  {
+    "constituency": "pallavaram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Karunanithi",
+        "party": "DMK",
+        "votes": 126427
+      },
+      {
+        "name": "Rajendran",
+        "party": "ADMK",
+        "votes": 88644
+      },
+      {
+        "name": "Minishree Kanagaraj",
+        "party": "NTK",
+        "votes": 21522
+      },
+      {
+        "name": "Senthil Arumugam",
+        "party": "MNM",
+        "votes": 20774
+      },
+      {
+        "name": "Murugesan",
+        "party": "DMDK",
+        "votes": 3719
+      }
+    ],
+    "winner": "Karunanithi",
+    "winner_votes": 126427,
+    "runner_up": "Rajendran",
+    "runner_votes": 88644,
+    "margin": 37783
+  },
+  {
+    "constituency": "tambaram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Raja.S.R",
+        "party": "DMK",
+        "votes": 116840
+      },
+      {
+        "name": "Chinnaiyah.T.K.M",
+        "party": "ADMK",
+        "votes": 80016
+      },
+      {
+        "name": "Elango.Siva",
+        "party": "MNM",
+        "votes": 22530
+      },
+      {
+        "name": "Sureshkumar.T",
+        "party": "NTK",
+        "votes": 19494
+      },
+      {
+        "name": "Karikalan.M",
+        "party": "UNKNOWN",
+        "votes": 4207
+      }
+    ],
+    "winner": "Raja.S.R",
+    "winner_votes": 116840,
+    "runner_up": "Chinnaiyah.T.K.M",
+    "runner_votes": 80016,
+    "margin": 36824
+  },
+  {
+    "constituency": "chengalpattu",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Varalakshmi.M",
+        "party": "DMK",
+        "votes": 130573
+      },
+      {
+        "name": "Gajendran.M",
+        "party": "ADMK",
+        "votes": 103908
+      },
+      {
+        "name": "Sanjeevinathan.K",
+        "party": "NTK",
+        "votes": 26868
+      },
+      {
+        "name": "Muthamilselvan.S",
+        "party": "IJK",
+        "votes": 4146
+      },
+      {
+        "name": "Sathishkumar.A",
+        "party": "UNKNOWN",
+        "votes": 3069
+      }
+    ],
+    "winner": "Varalakshmi.M",
+    "winner_votes": 130573,
+    "runner_up": "Gajendran.M",
+    "runner_votes": 103908,
+    "margin": 26665
+  },
+  {
+    "constituency": "thiruporur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.S.Balaji",
+        "party": "UNKNOWN",
+        "votes": 93954
+      },
+      {
+        "name": "Arumugam.K",
+        "party": "PMK",
+        "votes": 92007
+      },
+      {
+        "name": "Mohana Sundari.S",
+        "party": "NTK",
+        "votes": 20428
+      },
+      {
+        "name": "Lavanya.N",
+        "party": "MNM",
+        "votes": 8194
+      },
+      {
+        "name": "Kothandapani.M",
+        "party": "UNKNOWN",
+        "votes": 7662
+      }
+    ],
+    "winner": "S.S.Balaji",
+    "winner_votes": 93954,
+    "runner_up": "Arumugam.K",
+    "runner_votes": 92007,
+    "margin": 1947
+  },
+  {
+    "constituency": "cheyyur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Babu M",
+        "party": "UNKNOWN",
+        "votes": 82750
+      },
+      {
+        "name": "Kanitha S",
+        "party": "ADMK",
+        "votes": 78708
+      },
+      {
+        "name": "Rajesh R",
+        "party": "NTK",
+        "votes": 9653
+      },
+      {
+        "name": "Siva A",
+        "party": "DMDK",
+        "votes": 3054
+      },
+      {
+        "name": "Anbu Tamilsekaran P",
+        "party": "MNM",
+        "votes": 1968
+      }
+    ],
+    "winner": "Babu M",
+    "winner_votes": 82750,
+    "runner_up": "Kanitha S",
+    "runner_votes": 78708,
+    "margin": 4042
+  },
+  {
+    "constituency": "madurantakam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Maragatham. K",
+        "party": "ADMK",
+        "votes": 86646
+      },
+      {
+        "name": "Sathya. C.E",
+        "party": "DMK",
+        "votes": 83076
+      },
+      {
+        "name": "Sumitha. P",
+        "party": "NTK",
+        "votes": 9293
+      },
+      {
+        "name": "Moorthi . N",
+        "party": "DMDK",
+        "votes": 2137
+      },
+      {
+        "name": "Dinesh. K",
+        "party": "MNM",
+        "votes": 1488
+      }
+    ],
+    "winner": "Maragatham. K",
+    "winner_votes": 86646,
+    "runner_up": "Sathya. C.E",
+    "runner_votes": 83076,
+    "margin": 3570
+  },
+  {
+    "constituency": "uthiramerur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sundar K",
+        "party": "DMK",
+        "votes": 93427
+      },
+      {
+        "name": "Somasundaram V",
+        "party": "ADMK",
+        "votes": 91805
+      },
+      {
+        "name": "Kamacthi.S",
+        "party": "NTK",
+        "votes": 11405
+      },
+      {
+        "name": "Ranjithkumar.R.V",
+        "party": "UNKNOWN",
+        "votes": 7211
+      }
+    ],
+    "winner": "Sundar K",
+    "winner_votes": 93427,
+    "runner_up": "Somasundaram V",
+    "runner_votes": 91805,
+    "margin": 1622
+  },
+  {
+    "constituency": "kancheepuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "C.V.M.P. Ezhailzrasan",
+        "party": "DMK",
+        "votes": 102712
+      },
+      {
+        "name": "P. Magesh Kumar",
+        "party": "PMK",
+        "votes": 91117
+      },
+      {
+        "name": "S. Saldin",
+        "party": "NTK",
+        "votes": 13946
+      },
+      {
+        "name": "B. Gopinath",
+        "party": "MNM",
+        "votes": 12028
+      },
+      {
+        "name": "N. Manogaran",
+        "party": "UNKNOWN",
+        "votes": 2301
+      }
+    ],
+    "winner": "C.V.M.P. Ezhailzrasan",
+    "winner_votes": 102712,
+    "runner_up": "P. Magesh Kumar",
+    "runner_votes": 91117,
+    "margin": 11595
+  },
+  {
+    "constituency": "arakkonam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Ravi",
+        "party": "ADMK",
+        "votes": 85399
+      },
+      {
+        "name": "Gowthama Sannah.J",
+        "party": "UNKNOWN",
+        "votes": 58230
+      },
+      {
+        "name": "E.Abirami",
+        "party": "NTK",
+        "votes": 14631
+      },
+      {
+        "name": "K.C.Manivannan",
+        "party": "UNKNOWN",
+        "votes": 4777
+      },
+      {
+        "name": "S.Baskaran",
+        "party": "MNM",
+        "votes": 3543
+      }
+    ],
+    "winner": "S.Ravi",
+    "winner_votes": 85399,
+    "runner_up": "Gowthama Sannah.J",
+    "runner_votes": 58230,
+    "margin": 27169
+  },
+  {
+    "constituency": "sholinghur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "A.M.Munirathinam",
+        "party": "INC",
+        "votes": 110228
+      },
+      {
+        "name": "A.M.Krishnan",
+        "party": "PMK",
+        "votes": 83530
+      },
+      {
+        "name": "N.G.Parthiban",
+        "party": "UNKNOWN",
+        "votes": 12979
+      },
+      {
+        "name": "Y.R.Pavendhan",
+        "party": "NTK",
+        "votes": 9656
+      },
+      {
+        "name": "R.Jawahar",
+        "party": "MNM",
+        "votes": 1664
+      }
+    ],
+    "winner": "A.M.Munirathinam",
+    "winner_votes": 110228,
+    "runner_up": "A.M.Krishnan",
+    "runner_votes": 83530,
+    "margin": 26698
+  },
+  {
+    "constituency": "katpadi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Duraimurugan",
+        "party": "DMK",
+        "votes": 85140
+      },
+      {
+        "name": "V Ramu",
+        "party": "ADMK",
+        "votes": 84394
+      },
+      {
+        "name": "S Thirukkumaran",
+        "party": "NTK",
+        "votes": 10449
+      },
+      {
+        "name": "A S Raja",
+        "party": "UNKNOWN",
+        "votes": 1066
+      }
+    ],
+    "winner": "Duraimurugan",
+    "winner_votes": 85140,
+    "runner_up": "V Ramu",
+    "runner_votes": 84394,
+    "margin": 746
+  },
+  {
+    "constituency": "ranipet",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "R.Gandhi",
+        "party": "DMK",
+        "votes": 103291
+      },
+      {
+        "name": "S.M.Sugumar",
+        "party": "ADMK",
+        "votes": 86793
+      },
+      {
+        "name": "V.Shylaja",
+        "party": "NTK",
+        "votes": 10234
+      }
+    ],
+    "winner": "R.Gandhi",
+    "winner_votes": 103291,
+    "runner_up": "S.M.Sugumar",
+    "runner_votes": 86793,
+    "margin": 16498
+  },
+  {
+    "constituency": "arcot",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "J.L.Eswarappan",
+        "party": "DMK",
+        "votes": 103885
+      },
+      {
+        "name": "Elavazagan.K.L",
+        "party": "PMK",
+        "votes": 83927
+      },
+      {
+        "name": "R.Kathiravan",
+        "party": "NTK",
+        "votes": 12088
+      },
+      {
+        "name": "A.R.Mohamed Raffi",
+        "party": "MNM",
+        "votes": 2860
+      },
+      {
+        "name": "N.Janarthanan",
+        "party": "UNKNOWN",
+        "votes": 2190
+      }
+    ],
+    "winner": "J.L.Eswarappan",
+    "winner_votes": 103885,
+    "runner_up": "Elavazagan.K.L",
+    "runner_votes": 83927,
+    "margin": 19958
+  },
+  {
+    "constituency": "vellore",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Karthikeyan .P",
+        "party": "DMK",
+        "votes": 84299
+      },
+      {
+        "name": "Appu S.R.K",
+        "party": "ADMK",
+        "votes": 75118
+      },
+      {
+        "name": "Poonkundran .N",
+        "party": "NTK",
+        "votes": 8530
+      },
+      {
+        "name": "Vikram Chakravarthy .G",
+        "party": "MNM",
+        "votes": 7243
+      }
+    ],
+    "winner": "Karthikeyan .P",
+    "winner_votes": 84299,
+    "runner_up": "Appu S.R.K",
+    "runner_votes": 75118,
+    "margin": 9181
+  },
+  {
+    "constituency": "anaikattu",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "A.P.Nandakumar",
+        "party": "DMK",
+        "votes": 95159
+      },
+      {
+        "name": "D.Velazhagan",
+        "party": "ADMK",
+        "votes": 88799
+      },
+      {
+        "name": "A.Sumithra",
+        "party": "NTK",
+        "votes": 8125
+      },
+      {
+        "name": "M.Senthil Kumar",
+        "party": "IND",
+        "votes": 1357
+      },
+      {
+        "name": "V.D.Sathish Kumar",
+        "party": "UNKNOWN",
+        "votes": 1140
+      }
+    ],
+    "winner": "A.P.Nandakumar",
+    "winner_votes": 95159,
+    "runner_up": "D.Velazhagan",
+    "runner_votes": 88799,
+    "margin": 6360
+  },
+  {
+    "constituency": "kilvaithinankuppam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "M.Jagan Moorthy",
+        "party": "ADMK",
+        "votes": 84579
+      },
+      {
+        "name": "K Seetharaman",
+        "party": "DMK",
+        "votes": 73997
+      },
+      {
+        "name": "Divya Rani J",
+        "party": "NTK",
+        "votes": 10027
+      },
+      {
+        "name": "P Dhanaseelan",
+        "party": "DMDK",
+        "votes": 1432
+      }
+    ],
+    "winner": "M.Jagan Moorthy",
+    "winner_votes": 84579,
+    "runner_up": "K Seetharaman",
+    "runner_votes": 73997,
+    "margin": 10582
+  },
+  {
+    "constituency": "gudiyattam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Amulu.V",
+        "party": "DMK",
+        "votes": 100412
+      },
+      {
+        "name": "Paritha.G",
+        "party": "ADMK",
+        "votes": 93511
+      },
+      {
+        "name": "Kalaiyenthiri.R",
+        "party": "NTK",
+        "votes": 11834
+      },
+      {
+        "name": "Jayanthi Padmanaban.C",
+        "party": "UNKNOWN",
+        "votes": 1822
+      }
+    ],
+    "winner": "Amulu.V",
+    "winner_votes": 100412,
+    "runner_up": "Paritha.G",
+    "runner_votes": 93511,
+    "margin": 6901
+  },
+  {
+    "constituency": "vaniyambadi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "G.Sendhil Kumar",
+        "party": "ADMK",
+        "votes": 88018
+      },
+      {
+        "name": "N.Mohammed Nayeem",
+        "party": "UNKNOWN",
+        "votes": 83114
+      },
+      {
+        "name": "A.J.Devendhiran",
+        "party": "NTK",
+        "votes": 11226
+      },
+      {
+        "name": "T.S.Vakeel Ahmed",
+        "party": "UNKNOWN",
+        "votes": 1897
+      },
+      {
+        "name": "M.Gnana Doss",
+        "party": "MNM",
+        "votes": 1868
+      }
+    ],
+    "winner": "G.Sendhil Kumar",
+    "winner_votes": 88018,
+    "runner_up": "N.Mohammed Nayeem",
+    "runner_votes": 83114,
+    "margin": 4904
+  },
+  {
+    "constituency": "ambur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Vilwanathan.A.C",
+        "party": "DMK",
+        "votes": 90476
+      },
+      {
+        "name": "Nazar Mohamed.K",
+        "party": "ADMK",
+        "votes": 70244
+      },
+      {
+        "name": "Maharunnisha",
+        "party": "NTK",
+        "votes": 10150
+      },
+      {
+        "name": "Umar Farook.Asa",
+        "party": "UNKNOWN",
+        "votes": 1793
+      },
+      {
+        "name": "Raja.S",
+        "party": "MNM",
+        "votes": 1638
+      }
+    ],
+    "winner": "Vilwanathan.A.C",
+    "winner_votes": 90476,
+    "runner_up": "Nazar Mohamed.K",
+    "runner_votes": 70244,
+    "margin": 20232
+  },
+  {
+    "constituency": "jolarpet",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Devaraji.K.",
+        "party": "DMK",
+        "votes": 89490
+      },
+      {
+        "name": "Veeramani.K.C.",
+        "party": "ADMK",
+        "votes": 88399
+      },
+      {
+        "name": "Siva.A.",
+        "party": "NTK",
+        "votes": 13328
+      },
+      {
+        "name": "Karunanidhi.R.",
+        "party": "IND",
+        "votes": 1067
+      }
+    ],
+    "winner": "Devaraji.K.",
+    "winner_votes": 89490,
+    "runner_up": "Veeramani.K.C.",
+    "runner_votes": 88399,
+    "margin": 1091
+  },
+  {
+    "constituency": "tirupattur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "A. Nallathambi",
+        "party": "DMK",
+        "votes": 96522
+      },
+      {
+        "name": "T.K. Raja",
+        "party": "PMK",
+        "votes": 68282
+      },
+      {
+        "name": "M. Sumathi",
+        "party": "NTK",
+        "votes": 12127
+      },
+      {
+        "name": "A. Gnanasekar",
+        "party": "UNKNOWN",
+        "votes": 2702
+      },
+      {
+        "name": "B. Vijayakumar",
+        "party": "IND",
+        "votes": 1096
+      }
+    ],
+    "winner": "A. Nallathambi",
+    "winner_votes": 96522,
+    "runner_up": "T.K. Raja",
+    "runner_votes": 68282,
+    "margin": 28240
+  },
+  {
+    "constituency": "uthangarai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "T.M.Tamilselvam",
+        "party": "ADMK",
+        "votes": 99675
+      },
+      {
+        "name": "S.Arumugam",
+        "party": "INC",
+        "votes": 71288
+      },
+      {
+        "name": "Elangovan",
+        "party": "NTK",
+        "votes": 10424
+      },
+      {
+        "name": "R.Bakyaraj",
+        "party": "DMDK",
+        "votes": 2291
+      },
+      {
+        "name": "K.Murugesan",
+        "party": "MNM",
+        "votes": 1254
+      }
+    ],
+    "winner": "T.M.Tamilselvam",
+    "winner_votes": 99675,
+    "runner_up": "S.Arumugam",
+    "runner_votes": 71288,
+    "margin": 28387
+  },
+  {
+    "constituency": "bargur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Mathiazhagan D",
+        "party": "DMK",
+        "votes": 97256
+      },
+      {
+        "name": "Krishnan A",
+        "party": "ADMK",
+        "votes": 84642
+      },
+      {
+        "name": "Karunakaran K",
+        "party": "NTK",
+        "votes": 10116
+      },
+      {
+        "name": "Ganesa Kumar S",
+        "party": "UNKNOWN",
+        "votes": 1061
+      }
+    ],
+    "winner": "Mathiazhagan D",
+    "winner_votes": 97256,
+    "runner_up": "Krishnan A",
+    "runner_votes": 84642,
+    "margin": 12614
+  },
+  {
+    "constituency": "krishnagiri",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ashokkumar.K",
+        "party": "ADMK",
+        "votes": 96050
+      },
+      {
+        "name": "Senguttuvan.T",
+        "party": "DMK",
+        "votes": 95256
+      },
+      {
+        "name": "Nirandari.V",
+        "party": "NTK",
+        "votes": 11137
+      },
+      {
+        "name": "Ravishankar.R.K",
+        "party": "MNM",
+        "votes": 3455
+      },
+      {
+        "name": "Chandramohan.K.M",
+        "party": "UNKNOWN",
+        "votes": 1088
+      }
+    ],
+    "winner": "Ashokkumar.K",
+    "winner_votes": 96050,
+    "runner_up": "Senguttuvan.T",
+    "runner_votes": 95256,
+    "margin": 794
+  },
+  {
+    "constituency": "veppanahalli",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.P.Munusamy",
+        "party": "ADMK",
+        "votes": 94104
+      },
+      {
+        "name": "P.Murugan",
+        "party": "DMK",
+        "votes": 91050
+      },
+      {
+        "name": "Sakthivel.M",
+        "party": "NTK",
+        "votes": 8310
+      },
+      {
+        "name": "S.M.Murugesan",
+        "party": "DMDK",
+        "votes": 3601
+      },
+      {
+        "name": "Abdul Azeez Amanullah",
+        "party": "IND",
+        "votes": 3022
+      }
+    ],
+    "winner": "K.P.Munusamy",
+    "winner_votes": 94104,
+    "runner_up": "P.Murugan",
+    "runner_votes": 91050,
+    "margin": 3054
+  },
+  {
+    "constituency": "hosur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Prakaash Y",
+        "party": "DMK",
+        "votes": 118231
+      },
+      {
+        "name": "Jyothi S",
+        "party": "ADMK",
+        "votes": 105864
+      },
+      {
+        "name": "Geetha Lakshmi S",
+        "party": "NTK",
+        "votes": 11422
+      },
+      {
+        "name": "Masood S",
+        "party": "MNM",
+        "votes": 6563
+      }
+    ],
+    "winner": "Prakaash Y",
+    "winner_votes": 118231,
+    "runner_up": "Jyothi S",
+    "runner_votes": 105864,
+    "margin": 12367
+  },
+  {
+    "constituency": "thalli",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ramachandran.T",
+        "party": "UNKNOWN",
+        "votes": 120641
+      },
+      {
+        "name": "Dr.Nagesh Kumar.C",
+        "party": "BJP",
+        "votes": 64415
+      },
+      {
+        "name": "Mary Selvarani.R",
+        "party": "NTK",
+        "votes": 3776
+      }
+    ],
+    "winner": "Ramachandran.T",
+    "winner_votes": 120641,
+    "runner_up": "Dr.Nagesh Kumar.C",
+    "runner_votes": 64415,
+    "margin": 56226
+  },
+  {
+    "constituency": "palacode",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Anbalagan.K.P.",
+        "party": "ADMK",
+        "votes": 110070
+      },
+      {
+        "name": "Murugan.P.K.",
+        "party": "DMK",
+        "votes": 81970
+      },
+      {
+        "name": "Kalaiselvi.G.",
+        "party": "NTK",
+        "votes": 7704
+      },
+      {
+        "name": "Vijayasankar.P.",
+        "party": "DMDK",
+        "votes": 2409
+      },
+      {
+        "name": "Rajasekar.D.",
+        "party": "MNM",
+        "votes": 1176
+      }
+    ],
+    "winner": "Anbalagan.K.P.",
+    "winner_votes": 110070,
+    "runner_up": "Murugan.P.K.",
+    "runner_votes": 81970,
+    "margin": 28100
+  },
+  {
+    "constituency": "dharmapuri",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Venkateshwaran.S.P.",
+        "party": "PMK",
+        "votes": 105630
+      },
+      {
+        "name": "Subramani.P",
+        "party": "DMK",
+        "votes": 78770
+      },
+      {
+        "name": "Rajendran.D.K.",
+        "party": "UNKNOWN",
+        "votes": 11226
+      },
+      {
+        "name": "Senthil Kumar (A) Senthil.A.",
+        "party": "NTK",
+        "votes": 8700
+      },
+      {
+        "name": "Jayavenkatesan.S.K.",
+        "party": "MNM",
+        "votes": 5083
+      }
+    ],
+    "winner": "Venkateshwaran.S.P.",
+    "winner_votes": 105630,
+    "runner_up": "Subramani.P",
+    "runner_votes": 78770,
+    "margin": 26860
+  },
+  {
+    "constituency": "pappireddipatti",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Govindasamy.A",
+        "party": "ADMK",
+        "votes": 114507
+      },
+      {
+        "name": "Prabhu Rajasekar.M",
+        "party": "DMK",
+        "votes": 77564
+      },
+      {
+        "name": "Palaniappan.P",
+        "party": "UNKNOWN",
+        "votes": 15863
+      },
+      {
+        "name": "Ramesh.R",
+        "party": "NTK",
+        "votes": 7573
+      },
+      {
+        "name": "Srinivasan",
+        "party": "MNM",
+        "votes": 1729
+      }
+    ],
+    "winner": "Govindasamy.A",
+    "winner_votes": 114507,
+    "runner_up": "Prabhu Rajasekar.M",
+    "runner_votes": 77564,
+    "margin": 36943
+  },
+  {
+    "constituency": "harur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sampathkumar.V",
+        "party": "ADMK",
+        "votes": 99061
+      },
+      {
+        "name": "Kumar.A",
+        "party": "UNKNOWN",
+        "votes": 68699
+      },
+      {
+        "name": "Murugan.R",
+        "party": "UNKNOWN",
+        "votes": 14327
+      },
+      {
+        "name": "Keerthana.K",
+        "party": "NTK",
+        "votes": 10950
+      }
+    ],
+    "winner": "Sampathkumar.V",
+    "winner_votes": 99061,
+    "runner_up": "Kumar.A",
+    "runner_votes": 68699,
+    "margin": 30362
+  },
+  {
+    "constituency": "chengam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Giri.M.P",
+        "party": "DMK",
+        "votes": 108081
+      },
+      {
+        "name": "Nainakannu.M.S",
+        "party": "ADMK",
+        "votes": 96511
+      },
+      {
+        "name": "Vennila.S",
+        "party": "NTK",
+        "votes": 12080
+      },
+      {
+        "name": "Anbu.S",
+        "party": "DMDK",
+        "votes": 2769
+      }
+    ],
+    "winner": "Giri.M.P",
+    "winner_votes": 108081,
+    "runner_up": "Nainakannu.M.S",
+    "runner_votes": 96511,
+    "margin": 11570
+  },
+  {
+    "constituency": "kilpennathur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.Pitchandi",
+        "party": "DMK",
+        "votes": 104675
+      },
+      {
+        "name": "K.Selvakumar",
+        "party": "PMK",
+        "votes": 77888
+      },
+      {
+        "name": "Dr.R.Rameshbabu",
+        "party": "NTK",
+        "votes": 11541
+      },
+      {
+        "name": "P.Karthikeyan",
+        "party": "UNKNOWN",
+        "votes": 2191
+      },
+      {
+        "name": "V.Suganantham",
+        "party": "MNM",
+        "votes": 1437
+      }
+    ],
+    "winner": "K.Pitchandi",
+    "winner_votes": 104675,
+    "runner_up": "K.Selvakumar",
+    "runner_votes": 77888,
+    "margin": 26787
+  },
+  {
+    "constituency": "kalasapakkam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Saravanan.P.S.T",
+        "party": "DMK",
+        "votes": 94134
+      },
+      {
+        "name": "Panneerselvam.V",
+        "party": "ADMK",
+        "votes": 84912
+      },
+      {
+        "name": "Balaji.E",
+        "party": "NTK",
+        "votes": 8822
+      },
+      {
+        "name": "Nehru.M",
+        "party": "DMDK",
+        "votes": 2756
+      }
+    ],
+    "winner": "Saravanan.P.S.T",
+    "winner_votes": 94134,
+    "runner_up": "Panneerselvam.V",
+    "runner_votes": 84912,
+    "margin": 9222
+  },
+  {
+    "constituency": "polur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Agri Krishnamurthy. S S",
+        "party": "ADMK",
+        "votes": 97732
+      },
+      {
+        "name": "Sekaran. K.V",
+        "party": "DMK",
+        "votes": 88007
+      },
+      {
+        "name": "Lavanya. L",
+        "party": "NTK",
+        "votes": 10197
+      },
+      {
+        "name": "Kalavathi. G",
+        "party": "MNM",
+        "votes": 1580
+      },
+      {
+        "name": "Daksnamoorthy. R",
+        "party": "IND",
+        "votes": 1188
+      }
+    ],
+    "winner": "Agri Krishnamurthy. S S",
+    "winner_votes": 97732,
+    "runner_up": "Sekaran. K.V",
+    "runner_votes": 88007,
+    "margin": 9725
+  },
+  {
+    "constituency": "arani",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sevoor Ramachandran. S",
+        "party": "ADMK",
+        "votes": 102961
+      },
+      {
+        "name": "S.S.Anbalagan",
+        "party": "DMK",
+        "votes": 99833
+      },
+      {
+        "name": "D.Prakalatha",
+        "party": "NTK",
+        "votes": 10491
+      },
+      {
+        "name": "V.Manikandan",
+        "party": "MNM",
+        "votes": 2213
+      },
+      {
+        "name": "G.Baskaran",
+        "party": "DMDK",
+        "votes": 1861
+      }
+    ],
+    "winner": "Sevoor Ramachandran. S",
+    "winner_votes": 102961,
+    "runner_up": "S.S.Anbalagan",
+    "runner_votes": 99833,
+    "margin": 3128
+  },
+  {
+    "constituency": "vandavasi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ambethkumar S",
+        "party": "DMK",
+        "votes": 102064
+      },
+      {
+        "name": "Murali S",
+        "party": "PMK",
+        "votes": 66111
+      },
+      {
+        "name": "Prabavathi G",
+        "party": "NTK",
+        "votes": 9284
+      },
+      {
+        "name": "Venkatesan P",
+        "party": "UNKNOWN",
+        "votes": 1728
+      },
+      {
+        "name": "Suresh S",
+        "party": "MNM",
+        "votes": 1692
+      }
+    ],
+    "winner": "Ambethkumar S",
+    "winner_votes": 102064,
+    "runner_up": "Murali S",
+    "runner_votes": 66111,
+    "margin": 35953
+  },
+  {
+    "constituency": "gingee",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Masthan K S",
+        "party": "DMK",
+        "votes": 109625
+      },
+      {
+        "name": "Rajendiran P",
+        "party": "PMK",
+        "votes": 73822
+      },
+      {
+        "name": "Sugumar Ap",
+        "party": "NTK",
+        "votes": 9920
+      },
+      {
+        "name": "Gowtham Sagar A",
+        "party": "UNKNOWN",
+        "votes": 4811
+      },
+      {
+        "name": "Sripathi P",
+        "party": "MNM",
+        "votes": 2151
+      }
+    ],
+    "winner": "Masthan K S",
+    "winner_votes": 109625,
+    "runner_up": "Rajendiran P",
+    "runner_votes": 73822,
+    "margin": 35803
+  },
+  {
+    "constituency": "mailam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sivakumar C",
+        "party": "PMK",
+        "votes": 81044
+      },
+      {
+        "name": "Dr. Masilamani R",
+        "party": "DMK",
+        "votes": 78814
+      },
+      {
+        "name": "Umamaheswari L",
+        "party": "NTK",
+        "votes": 8340
+      },
+      {
+        "name": "Sundaresan A",
+        "party": "DMDK",
+        "votes": 3921
+      }
+    ],
+    "winner": "Sivakumar C",
+    "winner_votes": 81044,
+    "runner_up": "Dr. Masilamani R",
+    "runner_votes": 78814,
+    "margin": 2230
+  },
+  {
+    "constituency": "tindivanam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Arjunan P",
+        "party": "ADMK",
+        "votes": 87152
+      },
+      {
+        "name": "Seethapathy P",
+        "party": "DMK",
+        "votes": 77399
+      },
+      {
+        "name": "Pachimuthu P",
+        "party": "NTK",
+        "votes": 9203
+      },
+      {
+        "name": "Chandralekha K",
+        "party": "DMDK",
+        "votes": 2701
+      },
+      {
+        "name": "Poyathu @ Anbin Poyyamozhi S",
+        "party": "MNM",
+        "votes": 2079
+      }
+    ],
+    "winner": "Arjunan P",
+    "winner_votes": 87152,
+    "runner_up": "Seethapathy P",
+    "runner_votes": 77399,
+    "margin": 9753
+  },
+  {
+    "constituency": "vanur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Chakrapani M",
+        "party": "ADMK",
+        "votes": 92219
+      },
+      {
+        "name": "Vanni Arasu",
+        "party": "UNKNOWN",
+        "votes": 70492
+      },
+      {
+        "name": "Latchoumy M",
+        "party": "NTK",
+        "votes": 8587
+      },
+      {
+        "name": "Ganapathi P M",
+        "party": "DMDK",
+        "votes": 5460
+      },
+      {
+        "name": "Sandoshkumar M",
+        "party": "MNM",
+        "votes": 2500
+      }
+    ],
+    "winner": "Chakrapani M",
+    "winner_votes": 92219,
+    "runner_up": "Vanni Arasu",
+    "runner_votes": 70492,
+    "margin": 21727
+  },
+  {
+    "constituency": "villupuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Lakshmanan R",
+        "party": "DMK",
+        "votes": 102271
+      },
+      {
+        "name": "Shanmugam C Ve",
+        "party": "ADMK",
+        "votes": 87403
+      },
+      {
+        "name": "Selvam J",
+        "party": "NTK",
+        "votes": 6375
+      }
+    ],
+    "winner": "Lakshmanan R",
+    "winner_votes": 102271,
+    "runner_up": "Shanmugam C Ve",
+    "runner_votes": 87403,
+    "margin": 14868
+  },
+  {
+    "constituency": "vikravandi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Pugazhenthi N",
+        "party": "DMK",
+        "votes": 93730
+      },
+      {
+        "name": "Muthamilselvan R",
+        "party": "ADMK",
+        "votes": 84157
+      },
+      {
+        "name": "Sheeba Ashmi R",
+        "party": "NTK",
+        "votes": 8216
+      },
+      {
+        "name": "Iyyanar R",
+        "party": "UNKNOWN",
+        "votes": 3053
+      }
+    ],
+    "winner": "Pugazhenthi N",
+    "winner_votes": 93730,
+    "runner_up": "Muthamilselvan R",
+    "runner_votes": 84157,
+    "margin": 9573
+  },
+  {
+    "constituency": "tirukkoyilur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.Ponmudy",
+        "party": "DMK",
+        "votes": 110980
+      },
+      {
+        "name": "Vat.Kalivaradhan",
+        "party": "BJP",
+        "votes": 51300
+      },
+      {
+        "name": "L.Venkatesan",
+        "party": "DMDK",
+        "votes": 13997
+      },
+      {
+        "name": "Murugan S",
+        "party": "NTK",
+        "votes": 11620
+      }
+    ],
+    "winner": "K.Ponmudy",
+    "winner_votes": 110980,
+    "runner_up": "Vat.Kalivaradhan",
+    "runner_votes": 51300,
+    "margin": 59680
+  },
+  {
+    "constituency": "ulundurpettai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Manikannan. A.J",
+        "party": "DMK",
+        "votes": 115451
+      },
+      {
+        "name": "Kumaraguru. R",
+        "party": "ADMK",
+        "votes": 110195
+      },
+      {
+        "name": "Pushba Mary. L",
+        "party": "NTK",
+        "votes": 9000
+      },
+      {
+        "name": "Rajamani. K.G.P.",
+        "party": "UNKNOWN",
+        "votes": 2848
+      },
+      {
+        "name": "Manikkannan. M",
+        "party": "IND",
+        "votes": 2107
+      }
+    ],
+    "winner": "Manikannan. A.J",
+    "winner_votes": 115451,
+    "runner_up": "Kumaraguru. R",
+    "runner_votes": 110195,
+    "margin": 5256
+  },
+  {
+    "constituency": "rishivandiyam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Karthikeyan K",
+        "party": "DMK",
+        "votes": 113912
+      },
+      {
+        "name": "Santhosh S A",
+        "party": "ADMK",
+        "votes": 72184
+      },
+      {
+        "name": "Suresh Manivannan R",
+        "party": "NTK",
+        "votes": 12066
+      },
+      {
+        "name": "Prabhu S",
+        "party": "UNKNOWN",
+        "votes": 10387
+      },
+      {
+        "name": "Murugan K",
+        "party": "IND",
+        "votes": 1508
+      }
+    ],
+    "winner": "Karthikeyan K",
+    "winner_votes": 113912,
+    "runner_up": "Santhosh S A",
+    "runner_votes": 72184,
+    "margin": 41728
+  },
+  {
+    "constituency": "sankarapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Udhayasuriyan T",
+        "party": "DMK",
+        "votes": 121186
+      },
+      {
+        "name": "Dr.Raja G",
+        "party": "PMK",
+        "votes": 75223
+      },
+      {
+        "name": "Rajiyama B",
+        "party": "NTK",
+        "votes": 9873
+      },
+      {
+        "name": "Arul P",
+        "party": "IND",
+        "votes": 2120
+      },
+      {
+        "name": "Mannan M P",
+        "party": "IND",
+        "votes": 1156
+      }
+    ],
+    "winner": "Udhayasuriyan T",
+    "winner_votes": 121186,
+    "runner_up": "Dr.Raja G",
+    "runner_votes": 75223,
+    "margin": 45963
+  },
+  {
+    "constituency": "kallakurichi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Senthilkumar.M",
+        "party": "ADMK",
+        "votes": 110643
+      },
+      {
+        "name": "Manirathinem.K.I",
+        "party": "INC",
+        "votes": 84752
+      },
+      {
+        "name": "Dravidamuthamilselvi.D",
+        "party": "NTK",
+        "votes": 16474
+      },
+      {
+        "name": "Vijayakumar.N",
+        "party": "DMDK",
+        "votes": 6571
+      },
+      {
+        "name": "Devimangayarkarasi.K",
+        "party": "IND",
+        "votes": 1197
+      }
+    ],
+    "winner": "Senthilkumar.M",
+    "winner_votes": 110643,
+    "runner_up": "Manirathinem.K.I",
+    "runner_votes": 84752,
+    "margin": 25891
+  },
+  {
+    "constituency": "gangavalli",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Nallathambi,A.",
+        "party": "ADMK",
+        "votes": 89568
+      },
+      {
+        "name": "Rekha Priyadharshini,J.",
+        "party": "DMK",
+        "votes": 82207
+      },
+      {
+        "name": "Vinothini,R.",
+        "party": "NTK",
+        "votes": 9323
+      },
+      {
+        "name": "Pandian,A.",
+        "party": "UNKNOWN",
+        "votes": 1519
+      }
+    ],
+    "winner": "Nallathambi,A.",
+    "winner_votes": 89568,
+    "runner_up": "Rekha Priyadharshini,J.",
+    "runner_votes": 82207,
+    "margin": 7361
+  },
+  {
+    "constituency": "attur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Jayasankaran, A.P.",
+        "party": "ADMK",
+        "votes": 95308
+      },
+      {
+        "name": "Chinnadurai, K.",
+        "party": "DMK",
+        "votes": 87051
+      },
+      {
+        "name": "Krishnaveni, S.",
+        "party": "NTK",
+        "votes": 10233
+      },
+      {
+        "name": "Sivakumar, P.",
+        "party": "MNM",
+        "votes": 1959
+      },
+      {
+        "name": "Madheswaran, S.",
+        "party": "UNKNOWN",
+        "votes": 1699
+      }
+    ],
+    "winner": "Jayasankaran, A.P.",
+    "winner_votes": 95308,
+    "runner_up": "Chinnadurai, K.",
+    "runner_votes": 87051,
+    "margin": 8257
+  },
+  {
+    "constituency": "yercaud",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "G. Chitra",
+        "party": "ADMK",
+        "votes": 121561
+      },
+      {
+        "name": "C. Tamilselvan",
+        "party": "DMK",
+        "votes": 95606
+      },
+      {
+        "name": "Jothi",
+        "party": "NTK",
+        "votes": 13308
+      },
+      {
+        "name": "C. Kumar",
+        "party": "DMDK",
+        "votes": 2986
+      }
+    ],
+    "winner": "G. Chitra",
+    "winner_votes": 121561,
+    "runner_up": "C. Tamilselvan",
+    "runner_votes": 95606,
+    "margin": 25955
+  },
+  {
+    "constituency": "omalur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "R.Mani",
+        "party": "ADMK",
+        "votes": 142488
+      },
+      {
+        "name": "A.Raja",
+        "party": "NTK",
+        "votes": 9416
+      },
+      {
+        "name": "V.Srinivasan",
+        "party": "MNM",
+        "votes": 2930
+      },
+      {
+        "name": "M.Karunakaran",
+        "party": "UNKNOWN",
+        "votes": 1228
+      },
+      {
+        "name": "K.K.Madheswaran",
+        "party": "UNKNOWN",
+        "votes": 1202
+      }
+    ],
+    "winner": "R.Mani",
+    "winner_votes": 142488,
+    "runner_up": "A.Raja",
+    "runner_votes": 9416,
+    "margin": 133072
+  },
+  {
+    "constituency": "mettur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sadhasivam.S",
+        "party": "PMK",
+        "votes": 97055
+      },
+      {
+        "name": "Srinivasaperumal.S",
+        "party": "DMK",
+        "votes": 96399
+      },
+      {
+        "name": "Manikandan.C",
+        "party": "NTK",
+        "votes": 9109
+      },
+      {
+        "name": "Anusuya.P",
+        "party": "MNM",
+        "votes": 4605
+      },
+      {
+        "name": "Selvan",
+        "party": "IND",
+        "votes": 2823
+      }
+    ],
+    "winner": "Sadhasivam.S",
+    "winner_votes": 97055,
+    "runner_up": "Srinivasaperumal.S",
+    "runner_votes": 96399,
+    "margin": 656
+  },
+  {
+    "constituency": "edappadi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Edappadi Palaniswami. K",
+        "party": "ADMK",
+        "votes": 163154
+      },
+      {
+        "name": "Sambathkumar. T",
+        "party": "DMK",
+        "votes": 69352
+      },
+      {
+        "name": "Shri Rathna",
+        "party": "NTK",
+        "votes": 6626
+      },
+      {
+        "name": "Thasapparaj. D",
+        "party": "MNM",
+        "votes": 1547
+      }
+    ],
+    "winner": "Edappadi Palaniswami. K",
+    "winner_votes": 163154,
+    "runner_up": "Sambathkumar. T",
+    "runner_votes": 69352,
+    "margin": 93802
+  },
+  {
+    "constituency": "sankari",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sundararajan, S.",
+        "party": "ADMK",
+        "votes": 115472
+      },
+      {
+        "name": "Rajesh, K.M.",
+        "party": "DMK",
+        "votes": 95427
+      },
+      {
+        "name": "Shobana, S.",
+        "party": "NTK",
+        "votes": 10862
+      },
+      {
+        "name": "Sengodan, K.",
+        "party": "MNM",
+        "votes": 3175
+      },
+      {
+        "name": "Chellamuthu, A.",
+        "party": "UNKNOWN",
+        "votes": 1471
+      }
+    ],
+    "winner": "Sundararajan, S.",
+    "winner_votes": 115472,
+    "runner_up": "Rajesh, K.M.",
+    "runner_votes": 95427,
+    "margin": 20045
+  },
+  {
+    "constituency": "salem (west)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Arul. R",
+        "party": "PMK",
+        "votes": 105483
+      },
+      {
+        "name": "Rajendran. A",
+        "party": "DMK",
+        "votes": 83984
+      },
+      {
+        "name": "Nagammal. S",
+        "party": "NTK",
+        "votes": 10668
+      },
+      {
+        "name": "Thiyagarajan. A",
+        "party": "MNM",
+        "votes": 7939
+      },
+      {
+        "name": "Alagaapuram R. Mohanraj",
+        "party": "DMDK",
+        "votes": 2307
+      }
+    ],
+    "winner": "Arul. R",
+    "winner_votes": 105483,
+    "runner_up": "Rajendran. A",
+    "runner_votes": 83984,
+    "margin": 21499
+  },
+  {
+    "constituency": "salem (north)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "R. Rajendran",
+        "party": "DMK",
+        "votes": 93432
+      },
+      {
+        "name": "G.Venkatachalam",
+        "party": "ADMK",
+        "votes": 85844
+      },
+      {
+        "name": "R S Guru Chakravarthy",
+        "party": "MNM",
+        "votes": 10718
+      },
+      {
+        "name": "Imayaeswaran N",
+        "party": "NTK",
+        "votes": 8155
+      }
+    ],
+    "winner": "R. Rajendran",
+    "winner_votes": 93432,
+    "runner_up": "G.Venkatachalam",
+    "runner_votes": 85844,
+    "margin": 7588
+  },
+  {
+    "constituency": "salem (south)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "E.Balasubramanian",
+        "party": "ADMK",
+        "votes": 97506
+      },
+      {
+        "name": "A.S.Saravanan",
+        "party": "DMK",
+        "votes": 74897
+      },
+      {
+        "name": "M.Prabu Manikandan",
+        "party": "MNM",
+        "votes": 10368
+      },
+      {
+        "name": "S.Mariamma",
+        "party": "NTK",
+        "votes": 10176
+      },
+      {
+        "name": "Se.Venkatajalam",
+        "party": "UNKNOWN",
+        "votes": 2970
+      }
+    ],
+    "winner": "E.Balasubramanian",
+    "winner_votes": 97506,
+    "runner_up": "A.S.Saravanan",
+    "runner_votes": 74897,
+    "margin": 22609
+  },
+  {
+    "constituency": "veerapandi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Rajamuthu, M.",
+        "party": "ADMK",
+        "votes": 111682
+      },
+      {
+        "name": "Tharun, A.K.",
+        "party": "DMK",
+        "votes": 91787
+      },
+      {
+        "name": "Rajeshkumar, S.",
+        "party": "NTK",
+        "votes": 9806
+      },
+      {
+        "name": "Selvam, S.K.",
+        "party": "UNKNOWN",
+        "votes": 4986
+      },
+      {
+        "name": "Amutha, R.",
+        "party": "IJK",
+        "votes": 1302
+      }
+    ],
+    "winner": "Rajamuthu, M.",
+    "winner_votes": 111682,
+    "runner_up": "Tharun, A.K.",
+    "runner_votes": 91787,
+    "margin": 19895
+  },
+  {
+    "constituency": "rasipuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Mathiventhan M",
+        "party": "DMK",
+        "votes": 90727
+      },
+      {
+        "name": "Saroja V. Dr",
+        "party": "ADMK",
+        "votes": 88775
+      }
+    ],
+    "winner": "Mathiventhan M",
+    "winner_votes": 90727,
+    "runner_up": "Saroja V. Dr",
+    "runner_votes": 88775,
+    "margin": 1952
+  },
+  {
+    "constituency": "senthamangalam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ponnusamy K",
+        "party": "DMK",
+        "votes": 90681
+      },
+      {
+        "name": "Chandran S",
+        "party": "ADMK",
+        "votes": 80188
+      },
+      {
+        "name": "Rohini T",
+        "party": "NTK",
+        "votes": 11654
+      },
+      {
+        "name": "Chandrasekaran C",
+        "party": "IND",
+        "votes": 11371
+      }
+    ],
+    "winner": "Ponnusamy K",
+    "winner_votes": 90681,
+    "runner_up": "Chandran S",
+    "runner_votes": 80188,
+    "margin": 10493
+  },
+  {
+    "constituency": "namakkal",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ramalingam P",
+        "party": "DMK",
+        "votes": 106494
+      },
+      {
+        "name": "Baskar K.P.P.",
+        "party": "ADMK",
+        "votes": 78633
+      },
+      {
+        "name": "Baskar B",
+        "party": "NTK",
+        "votes": 10122
+      },
+      {
+        "name": "Adham Farook S",
+        "party": "MNM",
+        "votes": 5589
+      }
+    ],
+    "winner": "Ramalingam P",
+    "winner_votes": 106494,
+    "runner_up": "Baskar K.P.P.",
+    "runner_votes": 78633,
+    "margin": 27861
+  },
+  {
+    "constituency": "paramathi-velur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sekar S",
+        "party": "ADMK",
+        "votes": 86034
+      },
+      {
+        "name": "Moorthiy K S",
+        "party": "DMK",
+        "votes": 78372
+      },
+      {
+        "name": "Uvarani K",
+        "party": "NTK",
+        "votes": 11684
+      },
+      {
+        "name": "Natarajan K",
+        "party": "MNM",
+        "votes": 1882
+      },
+      {
+        "name": "Saminathan P P",
+        "party": "UNKNOWN",
+        "votes": 1329
+      }
+    ],
+    "winner": "Sekar S",
+    "winner_votes": 86034,
+    "runner_up": "Moorthiy K S",
+    "runner_votes": 78372,
+    "margin": 7662
+  },
+  {
+    "constituency": "tiruchengodu",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Eswaran E R",
+        "party": "DMK",
+        "votes": 81688
+      },
+      {
+        "name": "Saraswathi Pon",
+        "party": "ADMK",
+        "votes": 78826
+      },
+      {
+        "name": "Natarajan P",
+        "party": "NTK",
+        "votes": 13967
+      },
+      {
+        "name": "Janagaraj R",
+        "party": "MNM",
+        "votes": 3724
+      }
+    ],
+    "winner": "Eswaran E R",
+    "winner_votes": 81688,
+    "runner_up": "Saraswathi Pon",
+    "runner_votes": 78826,
+    "margin": 2862
+  },
+  {
+    "constituency": "kumarapalayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Thangamani.P",
+        "party": "ADMK",
+        "votes": 100800
+      },
+      {
+        "name": "M.Venkatachalam",
+        "party": "DMK",
+        "votes": 69154
+      },
+      {
+        "name": "S.Varun",
+        "party": "NTK",
+        "votes": 13240
+      },
+      {
+        "name": "Ommsharravana.S",
+        "party": "IND",
+        "votes": 7342
+      },
+      {
+        "name": "K.Kamaraj",
+        "party": "MNM",
+        "votes": 6125
+      }
+    ],
+    "winner": "Thangamani.P",
+    "winner_votes": 100800,
+    "runner_up": "M.Venkatachalam",
+    "runner_votes": 69154,
+    "margin": 31646
+  },
+  {
+    "constituency": "erode (east)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Thirumahan Everaa,E.",
+        "party": "INC",
+        "votes": 67300
+      },
+      {
+        "name": "Yuvaraja,M.",
+        "party": "ADMK",
+        "votes": 58396
+      },
+      {
+        "name": "Gomathi,S.",
+        "party": "NTK",
+        "votes": 11629
+      },
+      {
+        "name": "Rajakumar,A.M.R",
+        "party": "MNM",
+        "votes": 10005
+      },
+      {
+        "name": "Muthukumaran,S.A.",
+        "party": "UNKNOWN",
+        "votes": 1204
+      }
+    ],
+    "winner": "Thirumahan Everaa,E.",
+    "winner_votes": 67300,
+    "runner_up": "Yuvaraja,M.",
+    "runner_votes": 58396,
+    "margin": 8904
+  },
+  {
+    "constituency": "erode (west)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Muthusamy S",
+        "party": "DMK",
+        "votes": 100757
+      },
+      {
+        "name": "Ramalingam K V",
+        "party": "ADMK",
+        "votes": 78668
+      },
+      {
+        "name": "Chandra Kumar P",
+        "party": "NTK",
+        "votes": 13353
+      },
+      {
+        "name": "Durai Sevugan",
+        "party": "MNM",
+        "votes": 8107
+      }
+    ],
+    "winner": "Muthusamy S",
+    "winner_votes": 100757,
+    "runner_up": "Ramalingam K V",
+    "runner_votes": 78668,
+    "margin": 22089
+  },
+  {
+    "constituency": "dharapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kayalvizhi N",
+        "party": "DMK",
+        "votes": 89986
+      },
+      {
+        "name": "Murugan L",
+        "party": "BJP",
+        "votes": 88593
+      },
+      {
+        "name": "Ranjitha K",
+        "party": "NTK",
+        "votes": 6753
+      },
+      {
+        "name": "Charli A",
+        "party": "MNM",
+        "votes": 2130
+      },
+      {
+        "name": "Kalarani C",
+        "party": "UNKNOWN",
+        "votes": 1172
+      }
+    ],
+    "winner": "Kayalvizhi N",
+    "winner_votes": 89986,
+    "runner_up": "Murugan L",
+    "runner_votes": 88593,
+    "margin": 1393
+  },
+  {
+    "constituency": "kangayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Saminathan.M.P",
+        "party": "DMK",
+        "votes": 94197
+      },
+      {
+        "name": "Ramalingam.A.S",
+        "party": "ADMK",
+        "votes": 86866
+      },
+      {
+        "name": "Sivanantham.K",
+        "party": "NTK",
+        "votes": 11307
+      },
+      {
+        "name": "Appasamy.R",
+        "party": "IND",
+        "votes": 2327
+      }
+    ],
+    "winner": "Saminathan.M.P",
+    "winner_votes": 94197,
+    "runner_up": "Ramalingam.A.S",
+    "runner_votes": 86866,
+    "margin": 7331
+  },
+  {
+    "constituency": "perundurai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Jayakumar, S.",
+        "party": "ADMK",
+        "votes": 85125
+      },
+      {
+        "name": "Kkc Balu",
+        "party": "DMK",
+        "votes": 70618
+      },
+      {
+        "name": "Loganathan, C.",
+        "party": "NTK",
+        "votes": 10294
+      },
+      {
+        "name": "Nandhakumar, C. K.",
+        "party": "MNM",
+        "votes": 3533
+      },
+      {
+        "name": "Shankarsamy",
+        "party": "IND",
+        "votes": 3336
+      }
+    ],
+    "winner": "Jayakumar, S.",
+    "winner_votes": 85125,
+    "runner_up": "Kkc Balu",
+    "runner_votes": 70618,
+    "margin": 14507
+  },
+  {
+    "constituency": "bhavani",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Karuppanan.K.C",
+        "party": "ADMK",
+        "votes": 100915
+      },
+      {
+        "name": "Durairaj.K.P",
+        "party": "DMK",
+        "votes": 78392
+      },
+      {
+        "name": "Sathya.M",
+        "party": "NTK",
+        "votes": 10471
+      },
+      {
+        "name": "Sadhanandham.K",
+        "party": "MNM",
+        "votes": 4221
+      }
+    ],
+    "winner": "Karuppanan.K.C",
+    "winner_votes": 100915,
+    "runner_up": "Durairaj.K.P",
+    "runner_votes": 78392,
+    "margin": 22523
+  },
+  {
+    "constituency": "anthiyur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Venkatachalam.A.G",
+        "party": "DMK",
+        "votes": 79096
+      },
+      {
+        "name": "Shanmugavel.K.S",
+        "party": "ADMK",
+        "votes": 77821
+      },
+      {
+        "name": "Saravanan.M",
+        "party": "NTK",
+        "votes": 8230
+      },
+      {
+        "name": "Gurunathan.M",
+        "party": "MNM",
+        "votes": 2474
+      },
+      {
+        "name": "Prathaban.A",
+        "party": "UNKNOWN",
+        "votes": 2045
+      }
+    ],
+    "winner": "Venkatachalam.A.G",
+    "winner_votes": 79096,
+    "runner_up": "Shanmugavel.K.S",
+    "runner_votes": 77821,
+    "margin": 1275
+  },
+  {
+    "constituency": "gobichettipalayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sengottaiyan K.A",
+        "party": "ADMK",
+        "votes": 108608
+      },
+      {
+        "name": "Manimaran G.V",
+        "party": "DMK",
+        "votes": 80045
+      },
+      {
+        "name": "Seethalakshmi M.K",
+        "party": "NTK",
+        "votes": 11719
+      },
+      {
+        "name": "Prakash N.K",
+        "party": "MNM",
+        "votes": 4291
+      },
+      {
+        "name": "Thulasimani N.K",
+        "party": "UNKNOWN",
+        "votes": 2682
+      }
+    ],
+    "winner": "Sengottaiyan K.A",
+    "winner_votes": 108608,
+    "runner_up": "Manimaran G.V",
+    "runner_votes": 80045,
+    "margin": 28563
+  },
+  {
+    "constituency": "bhavanisagar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "A.Bannari",
+        "party": "ADMK",
+        "votes": 99181
+      },
+      {
+        "name": "P.L Sundaram",
+        "party": "UNKNOWN",
+        "votes": 83173
+      },
+      {
+        "name": "V.Sangeetha",
+        "party": "NTK",
+        "votes": 8517
+      },
+      {
+        "name": "Karthikkumar.K",
+        "party": "MNM",
+        "votes": 4297
+      },
+      {
+        "name": "Ramesh.G",
+        "party": "DMDK",
+        "votes": 2197
+      }
+    ],
+    "winner": "A.Bannari",
+    "winner_votes": 99181,
+    "runner_up": "P.L Sundaram",
+    "runner_votes": 83173,
+    "margin": 16008
+  },
+  {
+    "constituency": "udhagamandalam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ganesh, R.",
+        "party": "INC",
+        "votes": 65530
+      },
+      {
+        "name": "Bhojarajan, M.",
+        "party": "BJP",
+        "votes": 60182
+      },
+      {
+        "name": "Jayakumar, A.",
+        "party": "NTK",
+        "votes": 6381
+      },
+      {
+        "name": "Dr.Suresh Babu, S.",
+        "party": "MNM",
+        "votes": 4935
+      },
+      {
+        "name": "Lakshmanan, T.",
+        "party": "UNKNOWN",
+        "votes": 1273
+      }
+    ],
+    "winner": "Ganesh, R.",
+    "winner_votes": 65530,
+    "runner_up": "Bhojarajan, M.",
+    "runner_votes": 60182,
+    "margin": 5348
+  },
+  {
+    "constituency": "gudalur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Pon.Jayaseelan",
+        "party": "ADMK",
+        "votes": 64496
+      },
+      {
+        "name": "Kasilingam, S.",
+        "party": "DMK",
+        "votes": 62551
+      },
+      {
+        "name": "Ketheeswaran, R.",
+        "party": "NTK",
+        "votes": 7317
+      },
+      {
+        "name": "Yogeswaran, A.",
+        "party": "DMDK",
+        "votes": 1173
+      }
+    ],
+    "winner": "Pon.Jayaseelan",
+    "winner_votes": 64496,
+    "runner_up": "Kasilingam, S.",
+    "runner_votes": 62551,
+    "margin": 1945
+  },
+  {
+    "constituency": "coonoor",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ramachandran, K.",
+        "party": "DMK",
+        "votes": 61820
+      },
+      {
+        "name": "Vinoth, D.",
+        "party": "ADMK",
+        "votes": 57715
+      },
+      {
+        "name": "Lavanya, M.",
+        "party": "NTK",
+        "votes": 7252
+      },
+      {
+        "name": "Rajakumar, H.B.",
+        "party": "MNM",
+        "votes": 3621
+      },
+      {
+        "name": "Kalaiselvan, S.",
+        "party": "UNKNOWN",
+        "votes": 2527
+      }
+    ],
+    "winner": "Ramachandran, K.",
+    "winner_votes": 61820,
+    "runner_up": "Vinoth, D.",
+    "runner_votes": 57715,
+    "margin": 4105
+  },
+  {
+    "constituency": "mettuppalayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Selvaraj A K",
+        "party": "ADMK",
+        "votes": 105231
+      },
+      {
+        "name": "Shanmugasundaram T R",
+        "party": "DMK",
+        "votes": 102775
+      },
+      {
+        "name": "Yasmin K",
+        "party": "NTK",
+        "votes": 10954
+      },
+      {
+        "name": "Saravanan P",
+        "party": "UNKNOWN",
+        "votes": 1864
+      }
+    ],
+    "winner": "Selvaraj A K",
+    "winner_votes": 105231,
+    "runner_up": "Shanmugasundaram T R",
+    "runner_votes": 102775,
+    "margin": 2456
+  },
+  {
+    "constituency": "avanashi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Dhanapal, P",
+        "party": "ADMK",
+        "votes": 117284
+      },
+      {
+        "name": "Athiyamaan Raju",
+        "party": "DMK",
+        "votes": 66382
+      },
+      {
+        "name": "Shoba",
+        "party": "NTK",
+        "votes": 13256
+      },
+      {
+        "name": "Venkateswaran, A",
+        "party": "MNM",
+        "votes": 8379
+      },
+      {
+        "name": "Meera, K",
+        "party": "DMDK",
+        "votes": 2577
+      }
+    ],
+    "winner": "Dhanapal, P",
+    "winner_votes": 117284,
+    "runner_up": "Athiyamaan Raju",
+    "runner_votes": 66382,
+    "margin": 50902
+  },
+  {
+    "constituency": "tiruppur (north)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Vijeyakumar.K.N",
+        "party": "ADMK",
+        "votes": 113384
+      },
+      {
+        "name": "Ravi (Alias) Subramanian . M",
+        "party": "UNKNOWN",
+        "votes": 73282
+      },
+      {
+        "name": "Easwaran.S",
+        "party": "NTK",
+        "votes": 23110
+      },
+      {
+        "name": "Sivabalan.S",
+        "party": "MNM",
+        "votes": 19602
+      },
+      {
+        "name": "Selvakumar.M",
+        "party": "DMDK",
+        "votes": 3427
+      }
+    ],
+    "winner": "Vijeyakumar.K.N",
+    "winner_votes": 113384,
+    "runner_up": "Ravi (Alias) Subramanian . M",
+    "runner_votes": 73282,
+    "margin": 40102
+  },
+  {
+    "constituency": "tiruppur (south)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Selvaraj. K.",
+        "party": "DMK",
+        "votes": 75535
+      },
+      {
+        "name": "Gunasekaran. S.",
+        "party": "ADMK",
+        "votes": 70826
+      },
+      {
+        "name": "Shanmugasundaram. K.",
+        "party": "NTK",
+        "votes": 12898
+      },
+      {
+        "name": "Anusha Ravi.",
+        "party": "MNM",
+        "votes": 9934
+      },
+      {
+        "name": "Vishalakchi. A.",
+        "party": "UNKNOWN",
+        "votes": 1757
+      }
+    ],
+    "winner": "Selvaraj. K.",
+    "winner_votes": 75535,
+    "runner_up": "Gunasekaran. S.",
+    "runner_votes": 70826,
+    "margin": 4709
+  },
+  {
+    "constituency": "palladam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Anandan M S M",
+        "party": "ADMK",
+        "votes": 126903
+      },
+      {
+        "name": "Muthurathinam K",
+        "party": "DMK",
+        "votes": 94212
+      },
+      {
+        "name": "Subramanian S",
+        "party": "NTK",
+        "votes": 20524
+      },
+      {
+        "name": "Mayilsamy G",
+        "party": "MNM",
+        "votes": 10227
+      },
+      {
+        "name": "Jothimani R",
+        "party": "UNKNOWN",
+        "votes": 2618
+      }
+    ],
+    "winner": "Anandan M S M",
+    "winner_votes": 126903,
+    "runner_up": "Muthurathinam K",
+    "runner_votes": 94212,
+    "margin": 32691
+  },
+  {
+    "constituency": "sulur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kandasamy V.P.",
+        "party": "ADMK",
+        "votes": 118968
+      },
+      {
+        "name": "Premier Selvam (A)Kalichamy M",
+        "party": "DMK",
+        "votes": 87036
+      },
+      {
+        "name": "Elangovan. G",
+        "party": "NTK",
+        "votes": 14426
+      },
+      {
+        "name": "Ranganathan. A",
+        "party": "MNM",
+        "votes": 12658
+      },
+      {
+        "name": "Senthil Kumar. S.A.",
+        "party": "UNKNOWN",
+        "votes": 4111
+      }
+    ],
+    "winner": "Kandasamy V.P.",
+    "winner_votes": 118968,
+    "runner_up": "Premier Selvam (A)Kalichamy M",
+    "runner_votes": 87036,
+    "margin": 31932
+  },
+  {
+    "constituency": "kavundampalayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "G.Arunkumar",
+        "party": "ADMK",
+        "votes": 135669
+      },
+      {
+        "name": "R.Krishnan",
+        "party": "DMK",
+        "votes": 125893
+      },
+      {
+        "name": "Pankaj Jain",
+        "party": "MNM",
+        "votes": 23527
+      },
+      {
+        "name": "Kalamani.M",
+        "party": "NTK",
+        "votes": 17897
+      },
+      {
+        "name": "Aruna.M",
+        "party": "UNKNOWN",
+        "votes": 2002
+      }
+    ],
+    "winner": "G.Arunkumar",
+    "winner_votes": 135669,
+    "runner_up": "R.Krishnan",
+    "runner_votes": 125893,
+    "margin": 9776
+  },
+  {
+    "constituency": "coimbatore (north)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Amman K.Arjunan",
+        "party": "ADMK",
+        "votes": 81454
+      },
+      {
+        "name": "Shanmugasundaram V.M",
+        "party": "DMK",
+        "votes": 77453
+      },
+      {
+        "name": "Thangavelu R",
+        "party": "MNM",
+        "votes": 26503
+      },
+      {
+        "name": "Balendran C.B",
+        "party": "NTK",
+        "votes": 11433
+      },
+      {
+        "name": "Appathurai N.R",
+        "party": "UNKNOWN",
+        "votes": 1659
+      }
+    ],
+    "winner": "Amman K.Arjunan",
+    "winner_votes": 81454,
+    "runner_up": "Shanmugasundaram V.M",
+    "runner_votes": 77453,
+    "margin": 4001
+  },
+  {
+    "constituency": "thondamuthur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.P. Velumani",
+        "party": "ADMK",
+        "votes": 124225
+      },
+      {
+        "name": "Karthikeya",
+        "party": "DMK",
+        "votes": 82595
+      },
+      {
+        "name": "S. Shajahan",
+        "party": "MNM",
+        "votes": 11606
+      },
+      {
+        "name": "S. Kalaiarasi",
+        "party": "NTK",
+        "votes": 8042
+      },
+      {
+        "name": "R.Sathishkumar",
+        "party": "UNKNOWN",
+        "votes": 1235
+      }
+    ],
+    "winner": "S.P. Velumani",
+    "winner_votes": 124225,
+    "runner_up": "Karthikeya",
+    "runner_votes": 82595,
+    "margin": 41630
+  },
+  {
+    "constituency": "coimbatore (south)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Vanathi Srinivasan",
+        "party": "BJP",
+        "votes": 53209
+      },
+      {
+        "name": "Kamalhaasan",
+        "party": "MNM",
+        "votes": 51481
+      },
+      {
+        "name": "Mayura S Jayakumar",
+        "party": "INC",
+        "votes": 42383
+      },
+      {
+        "name": "Abdul Wahab",
+        "party": "NTK",
+        "votes": 4300
+      }
+    ],
+    "winner": "Vanathi Srinivasan",
+    "winner_votes": 53209,
+    "runner_up": "Kamalhaasan",
+    "runner_votes": 51481,
+    "margin": 1728
+  },
+  {
+    "constituency": "singanallur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Jayaram, K.R",
+        "party": "ADMK",
+        "votes": 81244
+      },
+      {
+        "name": "Karthik, N",
+        "party": "DMK",
+        "votes": 70390
+      }
+    ],
+    "winner": "Jayaram, K.R",
+    "winner_votes": 81244,
+    "runner_up": "Karthik, N",
+    "runner_votes": 70390,
+    "margin": 10854
+  },
+  {
+    "constituency": "kinathukadavu",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Damodaran.S",
+        "party": "ADMK",
+        "votes": 101537
+      },
+      {
+        "name": "Kuruchi Prabhakaran",
+        "party": "DMK",
+        "votes": 100442
+      },
+      {
+        "name": "Siva.A",
+        "party": "MNM",
+        "votes": 13939
+      },
+      {
+        "name": "Umajagadesh.M",
+        "party": "NTK",
+        "votes": 11280
+      },
+      {
+        "name": "Rohini Ma.Pa",
+        "party": "UNKNOWN",
+        "votes": 1248
+      }
+    ],
+    "winner": "Damodaran.S",
+    "winner_votes": 101537,
+    "runner_up": "Kuruchi Prabhakaran",
+    "runner_votes": 100442,
+    "margin": 1095
+  },
+  {
+    "constituency": "pollachi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Pollachi V. Jayaraman",
+        "party": "ADMK",
+        "votes": 80567
+      },
+      {
+        "name": "Dr. Varadharajan, K.",
+        "party": "DMK",
+        "votes": 78842
+      },
+      {
+        "name": "Sathieshkumar, V.T.",
+        "party": "MNM",
+        "votes": 7589
+      },
+      {
+        "name": "Logeswari, N.",
+        "party": "NTK",
+        "votes": 6402
+      },
+      {
+        "name": "Sugumar, K.",
+        "party": "UNKNOWN",
+        "votes": 1141
+      }
+    ],
+    "winner": "Pollachi V. Jayaraman",
+    "winner_votes": 80567,
+    "runner_up": "Dr. Varadharajan, K.",
+    "runner_votes": 78842,
+    "margin": 1725
+  },
+  {
+    "constituency": "valparai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Amulkandasami T K",
+        "party": "ADMK",
+        "votes": 71672
+      },
+      {
+        "name": "Arumugam M",
+        "party": "UNKNOWN",
+        "votes": 59449
+      },
+      {
+        "name": "Kohila C",
+        "party": "NTK",
+        "votes": 7632
+      },
+      {
+        "name": "Senthilraj D",
+        "party": "MNM",
+        "votes": 3314
+      },
+      {
+        "name": "Murugaraj M S",
+        "party": "DMDK",
+        "votes": 1335
+      }
+    ],
+    "winner": "Amulkandasami T K",
+    "winner_votes": 71672,
+    "runner_up": "Arumugam M",
+    "runner_votes": 59449,
+    "margin": 12223
+  },
+  {
+    "constituency": "udumalaipettai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Radhakrishnan,K.",
+        "party": "ADMK",
+        "votes": 96893
+      },
+      {
+        "name": "Thennarasu,K.",
+        "party": "INC",
+        "votes": 74998
+      },
+      {
+        "name": "Babu Ranjendra Prasad,A.",
+        "party": "NTK",
+        "votes": 8592
+      },
+      {
+        "name": "Srinithi,V.",
+        "party": "MNM",
+        "votes": 8163
+      },
+      {
+        "name": "Palanisamy,R.",
+        "party": "UNKNOWN",
+        "votes": 1043
+      }
+    ],
+    "winner": "Radhakrishnan,K.",
+    "winner_votes": 96893,
+    "runner_up": "Thennarasu,K.",
+    "runner_votes": 74998,
+    "margin": 21895
+  },
+  {
+    "constituency": "madathukulam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "C Mahendran",
+        "party": "ADMK",
+        "votes": 84313
+      },
+      {
+        "name": "R.Jayaramakrishnan",
+        "party": "DMK",
+        "votes": 77875
+      },
+      {
+        "name": "C.Shanmugavelu",
+        "party": "UNKNOWN",
+        "votes": 6515
+      },
+      {
+        "name": "U Sanuja",
+        "party": "NTK",
+        "votes": 6245
+      },
+      {
+        "name": "K Kumaresan",
+        "party": "MNM",
+        "votes": 2894
+      }
+    ],
+    "winner": "C Mahendran",
+    "winner_votes": 84313,
+    "runner_up": "R.Jayaramakrishnan",
+    "runner_votes": 77875,
+    "margin": 6438
+  },
+  {
+    "constituency": "palani",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Senthil Kumar I.P",
+        "party": "DMK",
+        "votes": 108566
+      },
+      {
+        "name": "Ravi Manoharan K",
+        "party": "ADMK",
+        "votes": 78510
+      },
+      {
+        "name": "Vinoth Rajasekaran G",
+        "party": "NTK",
+        "votes": 7656
+      },
+      {
+        "name": "Poovendhan T",
+        "party": "MNM",
+        "votes": 3732
+      },
+      {
+        "name": "Veerakumar V",
+        "party": "UNKNOWN",
+        "votes": 2255
+      }
+    ],
+    "winner": "Senthil Kumar I.P",
+    "winner_votes": 108566,
+    "runner_up": "Ravi Manoharan K",
+    "runner_votes": 78510,
+    "margin": 30056
+  },
+  {
+    "constituency": "oddanchatram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sakkarapani R",
+        "party": "DMK",
+        "votes": 109970
+      },
+      {
+        "name": "Nataraj N.P",
+        "party": "ADMK",
+        "votes": 81228
+      },
+      {
+        "name": "Sakthi Devi T",
+        "party": "NTK",
+        "votes": 4944
+      },
+      {
+        "name": "Siva Kumar M",
+        "party": "DMDK",
+        "votes": 1427
+      },
+      {
+        "name": "Abdul Hadi A",
+        "party": "MNM",
+        "votes": 1082
+      }
+    ],
+    "winner": "Sakkarapani R",
+    "winner_votes": 109970,
+    "runner_up": "Nataraj N.P",
+    "runner_votes": 81228,
+    "margin": 28742
+  },
+  {
+    "constituency": "athoor",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Periyasamy I",
+        "party": "DMK",
+        "votes": 165809
+      },
+      {
+        "name": "Thilagabama M",
+        "party": "PMK",
+        "votes": 30238
+      },
+      {
+        "name": "Simon Justin A",
+        "party": "NTK",
+        "votes": 17168
+      },
+      {
+        "name": "Sivasakthivel P",
+        "party": "MNM",
+        "votes": 3241
+      }
+    ],
+    "winner": "Periyasamy I",
+    "winner_votes": 165809,
+    "runner_up": "Thilagabama M",
+    "runner_votes": 30238,
+    "margin": 135571
+  },
+  {
+    "constituency": "nilakkottai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Thenmozhi",
+        "party": "ADMK",
+        "votes": 91461
+      },
+      {
+        "name": "K.Murugavelrajan",
+        "party": "DMK",
+        "votes": 63843
+      },
+      {
+        "name": "G.Vasanthadevi",
+        "party": "NTK",
+        "votes": 17509
+      },
+      {
+        "name": "K.Ramasamy",
+        "party": "DMDK",
+        "votes": 3704
+      },
+      {
+        "name": "Ananth",
+        "party": "MNM",
+        "votes": 3181
+      }
+    ],
+    "winner": "S.Thenmozhi",
+    "winner_votes": 91461,
+    "runner_up": "K.Murugavelrajan",
+    "runner_votes": 63843,
+    "margin": 27618
+  },
+  {
+    "constituency": "natham",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Natham.R.Viswanathan",
+        "party": "ADMK",
+        "votes": 107762
+      },
+      {
+        "name": "M.A.Andi Ambalam",
+        "party": "DMK",
+        "votes": 95830
+      },
+      {
+        "name": "Doctor.V.Sivasankaran",
+        "party": "NTK",
+        "votes": 14762
+      },
+      {
+        "name": "N.Raja",
+        "party": "UNKNOWN",
+        "votes": 1721
+      }
+    ],
+    "winner": "Natham.R.Viswanathan",
+    "winner_votes": 107762,
+    "runner_up": "M.A.Andi Ambalam",
+    "runner_votes": 95830,
+    "margin": 11932
+  },
+  {
+    "constituency": "dindigul",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sreenivasan.C",
+        "party": "ADMK",
+        "votes": 90595
+      },
+      {
+        "name": "Pandi.N",
+        "party": "UNKNOWN",
+        "votes": 72848
+      },
+      {
+        "name": "Jayasundar.R",
+        "party": "NTK",
+        "votes": 14860
+      },
+      {
+        "name": "Rajendran.R",
+        "party": "MNM",
+        "votes": 9063
+      },
+      {
+        "name": "Ramuthevar.P",
+        "party": "UNKNOWN",
+        "votes": 2427
+      }
+    ],
+    "winner": "Sreenivasan.C",
+    "winner_votes": 90595,
+    "runner_up": "Pandi.N",
+    "runner_votes": 72848,
+    "margin": 17747
+  },
+  {
+    "constituency": "vedasandur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Gandhirajan S",
+        "party": "DMK",
+        "votes": 106481
+      },
+      {
+        "name": "Paramasivam V P B",
+        "party": "ADMK",
+        "votes": 88928
+      },
+      {
+        "name": "Pothumani R",
+        "party": "NTK",
+        "votes": 8495
+      },
+      {
+        "name": "Ramasamy P",
+        "party": "UNKNOWN",
+        "votes": 2041
+      },
+      {
+        "name": "Palanichamy B",
+        "party": "IND",
+        "votes": 1293
+      }
+    ],
+    "winner": "Gandhirajan S",
+    "winner_votes": 106481,
+    "runner_up": "Paramasivam V P B",
+    "runner_votes": 88928,
+    "margin": 17553
+  },
+  {
+    "constituency": "aravakurichi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Elango. R",
+        "party": "DMK",
+        "votes": 93369
+      },
+      {
+        "name": "Annamalai. K",
+        "party": "BJP",
+        "votes": 68553
+      },
+      {
+        "name": "Anitha Parveen. M",
+        "party": "NTK",
+        "votes": 7188
+      },
+      {
+        "name": "Thangavel. P. S. N",
+        "party": "UNKNOWN",
+        "votes": 1599
+      },
+      {
+        "name": "Mohammed Haneef Shahil. K. S",
+        "party": "MNM",
+        "votes": 1382
+      }
+    ],
+    "winner": "Elango. R",
+    "winner_votes": 93369,
+    "runner_up": "Annamalai. K",
+    "runner_votes": 68553,
+    "margin": 24816
+  },
+  {
+    "constituency": "karur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Senthilbalaji V",
+        "party": "DMK",
+        "votes": 101757
+      },
+      {
+        "name": "Vijayabhaskar. M.R",
+        "party": "ADMK",
+        "votes": 89309
+      },
+      {
+        "name": "Karuppaiya.R",
+        "party": "NTK",
+        "votes": 7316
+      },
+      {
+        "name": "Mohanraj.S",
+        "party": "MNM",
+        "votes": 4154
+      }
+    ],
+    "winner": "Senthilbalaji V",
+    "winner_votes": 101757,
+    "runner_up": "Vijayabhaskar. M.R",
+    "runner_votes": 89309,
+    "margin": 12448
+  },
+  {
+    "constituency": "krishnarayapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sivagama Sundari.K",
+        "party": "DMK",
+        "votes": 96540
+      },
+      {
+        "name": "Muthukumar",
+        "party": "ADMK",
+        "votes": 64915
+      },
+      {
+        "name": "Ilakiya.R",
+        "party": "NTK",
+        "votes": 9706
+      },
+      {
+        "name": "Kathirvel.M",
+        "party": "DMDK",
+        "votes": 1946
+      },
+      {
+        "name": "Saravanan.V",
+        "party": "MNM",
+        "votes": 1848
+      }
+    ],
+    "winner": "Sivagama Sundari.K",
+    "winner_votes": 96540,
+    "runner_up": "Muthukumar",
+    "runner_votes": 64915,
+    "margin": 31625
+  },
+  {
+    "constituency": "kulithalai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "R.Manickam",
+        "party": "DMK",
+        "votes": 100829
+      },
+      {
+        "name": "N.R.Chandrasekar",
+        "party": "ADMK",
+        "votes": 77289
+      },
+      {
+        "name": "Seeni.Prakasu",
+        "party": "NTK",
+        "votes": 11511
+      }
+    ],
+    "winner": "R.Manickam",
+    "winner_votes": 100829,
+    "runner_up": "N.R.Chandrasekar",
+    "runner_votes": 77289,
+    "margin": 23540
+  },
+  {
+    "constituency": "manapparai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Abdul Samad P",
+        "party": "DMK",
+        "votes": 98077
+      },
+      {
+        "name": "Chandrasekar.R",
+        "party": "ADMK",
+        "votes": 85834
+      },
+      {
+        "name": "Kanimozhi.P",
+        "party": "NTK",
+        "votes": 19450
+      },
+      {
+        "name": "Krishnagopal P",
+        "party": "DMDK",
+        "votes": 10719
+      }
+    ],
+    "winner": "Abdul Samad P",
+    "winner_votes": 98077,
+    "runner_up": "Chandrasekar.R",
+    "runner_votes": 85834,
+    "margin": 12243
+  },
+  {
+    "constituency": "srirangam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Palaniyandi.M",
+        "party": "DMK",
+        "votes": 113904
+      },
+      {
+        "name": "Kupa Krishnan",
+        "party": "ADMK",
+        "votes": 93989
+      },
+      {
+        "name": "K.Selvarathi",
+        "party": "NTK",
+        "votes": 17911
+      },
+      {
+        "name": "Y.Jacob",
+        "party": "IND",
+        "votes": 4082
+      },
+      {
+        "name": "Sarubala.R.Thondaiman",
+        "party": "UNKNOWN",
+        "votes": 3487
+      }
+    ],
+    "winner": "Palaniyandi.M",
+    "winner_votes": 113904,
+    "runner_up": "Kupa Krishnan",
+    "runner_votes": 93989,
+    "margin": 19915
+  },
+  {
+    "constituency": "tiruchirappalli (west)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Nehru, K.N.",
+        "party": "DMK",
+        "votes": 118133
+      },
+      {
+        "name": "Padmanathan, V.",
+        "party": "ADMK",
+        "votes": 33024
+      },
+      {
+        "name": "Vinodh, V.",
+        "party": "NTK",
+        "votes": 15725
+      },
+      {
+        "name": "Abubacker Siddiq, M.",
+        "party": "MNM",
+        "votes": 10546
+      },
+      {
+        "name": "Abdullah Hassan Faizy, R.",
+        "party": "UNKNOWN",
+        "votes": 2545
+      }
+    ],
+    "winner": "Nehru, K.N.",
+    "winner_votes": 118133,
+    "runner_up": "Padmanathan, V.",
+    "runner_votes": 33024,
+    "margin": 85109
+  },
+  {
+    "constituency": "tiruchirappalli (east)",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Inigo Irudayaraj,S.",
+        "party": "DMK",
+        "votes": 94302
+      },
+      {
+        "name": "Vellamandi Natarajan,N.",
+        "party": "ADMK",
+        "votes": 40505
+      },
+      {
+        "name": "Prabu,R.",
+        "party": "NTK",
+        "votes": 14312
+      },
+      {
+        "name": "Veerasakthi,D.",
+        "party": "MNM",
+        "votes": 11396
+      },
+      {
+        "name": "Manoharan.R.",
+        "party": "UNKNOWN",
+        "votes": 9089
+      }
+    ],
+    "winner": "Inigo Irudayaraj,S.",
+    "winner_votes": 94302,
+    "runner_up": "Vellamandi Natarajan,N.",
+    "runner_votes": 40505,
+    "margin": 53797
+  },
+  {
+    "constituency": "thiruverumbur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Anbil Mahesh Poyyamozhi",
+        "party": "DMK",
+        "votes": 105424
+      },
+      {
+        "name": "P Kumar",
+        "party": "ADMK",
+        "votes": 55727
+      },
+      {
+        "name": "V Cholasooran",
+        "party": "NTK",
+        "votes": 15719
+      },
+      {
+        "name": "Muruganandam M",
+        "party": "MNM",
+        "votes": 14678
+      },
+      {
+        "name": "S. Senthilkumar",
+        "party": "DMDK",
+        "votes": 2293
+      }
+    ],
+    "winner": "Anbil Mahesh Poyyamozhi",
+    "winner_votes": 105424,
+    "runner_up": "P Kumar",
+    "runner_votes": 55727,
+    "margin": 49697
+  },
+  {
+    "constituency": "manachanallur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S. Kathiravan",
+        "party": "DMK",
+        "votes": 116334
+      },
+      {
+        "name": "M. Paranjothi",
+        "party": "ADMK",
+        "votes": 56716
+      },
+      {
+        "name": "Dr. Krishnasamy. V",
+        "party": "NTK",
+        "votes": 14443
+      },
+      {
+        "name": "R. Samson",
+        "party": "MNM",
+        "votes": 1996
+      },
+      {
+        "name": "M. Rajasekharn",
+        "party": "UNKNOWN",
+        "votes": 1631
+      }
+    ],
+    "winner": "S. Kathiravan",
+    "winner_votes": 116334,
+    "runner_up": "M. Paranjothi",
+    "runner_votes": 56716,
+    "margin": 59618
+  },
+  {
+    "constituency": "thuraiyur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Stalinkumar",
+        "party": "DMK",
+        "votes": 87786
+      },
+      {
+        "name": "T.Indragandhi",
+        "party": "ADMK",
+        "votes": 65715
+      },
+      {
+        "name": "R.Tamilzhselvi",
+        "party": "NTK",
+        "votes": 13158
+      },
+      {
+        "name": "T.N. Yuvarajan",
+        "party": "MNM",
+        "votes": 2528
+      },
+      {
+        "name": "K.Subramanian",
+        "party": "UNKNOWN",
+        "votes": 2435
+      }
+    ],
+    "winner": "S.Stalinkumar",
+    "winner_votes": 87786,
+    "runner_up": "T.Indragandhi",
+    "runner_votes": 65715,
+    "margin": 22071
+  },
+  {
+    "constituency": "perambalur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Prabhaharan, M.",
+        "party": "DMK",
+        "votes": 122090
+      },
+      {
+        "name": "Thamizhselvan, R.",
+        "party": "ADMK",
+        "votes": 91056
+      },
+      {
+        "name": "Maheshwari, M.",
+        "party": "NTK",
+        "votes": 18673
+      },
+      {
+        "name": "Rajendran, K.",
+        "party": "DMDK",
+        "votes": 2932
+      },
+      {
+        "name": "Sasikala, M.",
+        "party": "IJK",
+        "votes": 1080
+      }
+    ],
+    "winner": "Prabhaharan, M.",
+    "winner_votes": 122090,
+    "runner_up": "Thamizhselvan, R.",
+    "runner_votes": 91056,
+    "margin": 31034
+  },
+  {
+    "constituency": "kunnam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sivasankar, S.S.",
+        "party": "DMK",
+        "votes": 103922
+      },
+      {
+        "name": "Ramachandran, R.T.",
+        "party": "ADMK",
+        "votes": 97593
+      },
+      {
+        "name": "Arul, P.",
+        "party": "NTK",
+        "votes": 9354
+      },
+      {
+        "name": "Kaarthikeyan, S.",
+        "party": "UNKNOWN",
+        "votes": 2118
+      }
+    ],
+    "winner": "Sivasankar, S.S.",
+    "winner_votes": 103922,
+    "runner_up": "Ramachandran, R.T.",
+    "runner_votes": 97593,
+    "margin": 6329
+  },
+  {
+    "constituency": "ariyalur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Chinnappa K",
+        "party": "DMK",
+        "votes": 103975
+      },
+      {
+        "name": "Rajendran S",
+        "party": "ADMK",
+        "votes": 100741
+      },
+      {
+        "name": "Suguna Kumar",
+        "party": "NTK",
+        "votes": 12346
+      },
+      {
+        "name": "Durai.Manivel",
+        "party": "UNKNOWN",
+        "votes": 2044
+      },
+      {
+        "name": "Thanga. Shanmuga Sundaram",
+        "party": "UNKNOWN",
+        "votes": 1037
+      }
+    ],
+    "winner": "Chinnappa K",
+    "winner_votes": 103975,
+    "runner_up": "Rajendran S",
+    "runner_votes": 100741,
+    "margin": 3234
+  },
+  {
+    "constituency": "jayankondam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kannan Ka So Ka",
+        "party": "DMK",
+        "votes": 99529
+      },
+      {
+        "name": "Balu K",
+        "party": "PMK",
+        "votes": 94077
+      },
+      {
+        "name": "Mahalingam Neela",
+        "party": "NTK",
+        "votes": 9956
+      }
+    ],
+    "winner": "Kannan Ka So Ka",
+    "winner_votes": 99529,
+    "runner_up": "Balu K",
+    "runner_votes": 94077,
+    "margin": 5452
+  },
+  {
+    "constituency": "tittakudi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ganesan, C.V.",
+        "party": "DMK",
+        "votes": 83726
+      },
+      {
+        "name": "Periyasamy, D.",
+        "party": "BJP",
+        "votes": 62163
+      },
+      {
+        "name": "Kamatchi, N.",
+        "party": "NTK",
+        "votes": 10591
+      },
+      {
+        "name": "Umanath, R.",
+        "party": "DMDK",
+        "votes": 4142
+      },
+      {
+        "name": "Prabakaran, R.",
+        "party": "MNM",
+        "votes": 1745
+      }
+    ],
+    "winner": "Ganesan, C.V.",
+    "winner_votes": 83726,
+    "runner_up": "Periyasamy, D.",
+    "runner_votes": 62163,
+    "margin": 21563
+  },
+  {
+    "constituency": "vriddhachalam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Radhakrishnan",
+        "party": "INC",
+        "votes": 77064
+      },
+      {
+        "name": "Karthikeyan. J",
+        "party": "PMK",
+        "votes": 76202
+      },
+      {
+        "name": "Premalatha Vijayakant",
+        "party": "DMDK",
+        "votes": 25908
+      },
+      {
+        "name": "N. Amutha",
+        "party": "NTK",
+        "votes": 8642
+      }
+    ],
+    "winner": "Radhakrishnan",
+    "winner_votes": 77064,
+    "runner_up": "Karthikeyan. J",
+    "runner_votes": 76202,
+    "margin": 862
+  },
+  {
+    "constituency": "neyveli",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Saba.Rajendran",
+        "party": "DMK",
+        "votes": 75177
+      },
+      {
+        "name": "Jagan.K",
+        "party": "PMK",
+        "votes": 74200
+      },
+      {
+        "name": "Ramesh.K",
+        "party": "NTK",
+        "votes": 7785
+      },
+      {
+        "name": "Baktharatchagan.R",
+        "party": "UNKNOWN",
+        "votes": 2230
+      },
+      {
+        "name": "Ilangovan.R",
+        "party": "IJK",
+        "votes": 1011
+      }
+    ],
+    "winner": "Saba.Rajendran",
+    "winner_votes": 75177,
+    "runner_up": "Jagan.K",
+    "runner_votes": 74200,
+    "margin": 977
+  },
+  {
+    "constituency": "panruti",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Velmurugan.T",
+        "party": "DMK",
+        "votes": 93801
+      },
+      {
+        "name": "Rajendran.R",
+        "party": "ADMK",
+        "votes": 89104
+      },
+      {
+        "name": "Subhashini.R",
+        "party": "NTK",
+        "votes": 6547
+      },
+      {
+        "name": "Sivakozhundu.P",
+        "party": "DMDK",
+        "votes": 3362
+      },
+      {
+        "name": "Jaylani",
+        "party": "MNM",
+        "votes": 1670
+      }
+    ],
+    "winner": "Velmurugan.T",
+    "winner_votes": 93801,
+    "runner_up": "Rajendran.R",
+    "runner_votes": 89104,
+    "margin": 4697
+  },
+  {
+    "constituency": "kurinjipadi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "M.R.K.Panneerselvam",
+        "party": "DMK",
+        "votes": 101456
+      },
+      {
+        "name": "Selvi Ramajayam",
+        "party": "ADMK",
+        "votes": 83929
+      },
+      {
+        "name": "S.Sumathi",
+        "party": "NTK",
+        "votes": 8512
+      },
+      {
+        "name": "K.Chandramouli",
+        "party": "UNKNOWN",
+        "votes": 1189
+      }
+    ],
+    "winner": "M.R.K.Panneerselvam",
+    "winner_votes": 101456,
+    "runner_up": "Selvi Ramajayam",
+    "runner_votes": 83929,
+    "margin": 17527
+  },
+  {
+    "constituency": "bhuvanagiri",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Arunmozhithevan. A",
+        "party": "ADMK",
+        "votes": 96453
+      },
+      {
+        "name": "Saravanan. Durai.K",
+        "party": "DMK",
+        "votes": 88194
+      },
+      {
+        "name": "Rathinavel. R.",
+        "party": "NTK",
+        "votes": 6958
+      },
+      {
+        "name": "Balamurugan. K.S.K",
+        "party": "UNKNOWN",
+        "votes": 2470
+      }
+    ],
+    "winner": "Arunmozhithevan. A",
+    "winner_votes": 96453,
+    "runner_up": "Saravanan. Durai.K",
+    "runner_votes": 88194,
+    "margin": 8259
+  },
+  {
+    "constituency": "chidambaram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.A. Pandian",
+        "party": "ADMK",
+        "votes": 91961
+      },
+      {
+        "name": "S. Abdul Rahman",
+        "party": "UNKNOWN",
+        "votes": 75024
+      },
+      {
+        "name": "Natarajan Krishnamoorthy",
+        "party": "NTK",
+        "votes": 9071
+      },
+      {
+        "name": "G. Devasagayam",
+        "party": "MNM",
+        "votes": 2953
+      },
+      {
+        "name": "M. Nanthinidevi",
+        "party": "UNKNOWN",
+        "votes": 1388
+      }
+    ],
+    "winner": "K.A. Pandian",
+    "winner_votes": 91961,
+    "runner_up": "S. Abdul Rahman",
+    "runner_votes": 75024,
+    "margin": 16937
+  },
+  {
+    "constituency": "kattumannarkoil",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Sinthanai Selvan",
+        "party": "UNKNOWN",
+        "votes": 86056
+      },
+      {
+        "name": "N. Murugumaran",
+        "party": "ADMK",
+        "votes": 75491
+      },
+      {
+        "name": "P. Nivedha",
+        "party": "NTK",
+        "votes": 6806
+      },
+      {
+        "name": "S. Narayanamoorthy",
+        "party": "UNKNOWN",
+        "votes": 1904
+      },
+      {
+        "name": "Thanga Vikram",
+        "party": "MNM",
+        "votes": 1415
+      }
+    ],
+    "winner": "Sinthanai Selvan",
+    "winner_votes": 86056,
+    "runner_up": "N. Murugumaran",
+    "runner_votes": 75491,
+    "margin": 10565
+  },
+  {
+    "constituency": "sirkazhi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Panneerselvam.M",
+        "party": "DMK",
+        "votes": 94057
+      },
+      {
+        "name": "Bharathi.P.V",
+        "party": "ADMK",
+        "votes": 81909
+      },
+      {
+        "name": "Kavitha.A",
+        "party": "NTK",
+        "votes": 11013
+      },
+      {
+        "name": "Balu.Pon",
+        "party": "UNKNOWN",
+        "votes": 1308
+      }
+    ],
+    "winner": "Panneerselvam.M",
+    "winner_votes": 94057,
+    "runner_up": "Bharathi.P.V",
+    "runner_votes": 81909,
+    "margin": 12148
+  },
+  {
+    "constituency": "poompuhar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Nivedha M. Murugan",
+        "party": "DMK",
+        "votes": 96102
+      },
+      {
+        "name": "S.Pavunraj",
+        "party": "ADMK",
+        "votes": 92803
+      },
+      {
+        "name": "P. Kaliyammal",
+        "party": "NTK",
+        "votes": 14823
+      },
+      {
+        "name": "S.Senthamizhan",
+        "party": "UNKNOWN",
+        "votes": 1220
+      }
+    ],
+    "winner": "Nivedha M. Murugan",
+    "winner_votes": 96102,
+    "runner_up": "S.Pavunraj",
+    "runner_votes": 92803,
+    "margin": 3299
+  },
+  {
+    "constituency": "nagapattinam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "J. Mohamed Shanavas",
+        "party": "UNKNOWN",
+        "votes": 66281
+      },
+      {
+        "name": "Thanka.Kathiravan",
+        "party": "ADMK",
+        "votes": 59043
+      },
+      {
+        "name": "S.Augustine Arputharaj",
+        "party": "NTK",
+        "votes": 9976
+      },
+      {
+        "name": "C.Manjula",
+        "party": "UNKNOWN",
+        "votes": 3503
+      },
+      {
+        "name": "Syed Anas Mohideen Sahip",
+        "party": "MNM",
+        "votes": 2540
+      }
+    ],
+    "winner": "J. Mohamed Shanavas",
+    "winner_votes": 66281,
+    "runner_up": "Thanka.Kathiravan",
+    "runner_votes": 59043,
+    "margin": 7238
+  },
+  {
+    "constituency": "kilvelur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Nagaimaali V P",
+        "party": "UNKNOWN",
+        "votes": 67988
+      },
+      {
+        "name": "Vadivel Ravanan S",
+        "party": "PMK",
+        "votes": 51003
+      },
+      {
+        "name": "Ponelavazhaki S",
+        "party": "NTK",
+        "votes": 15173
+      }
+    ],
+    "winner": "Nagaimaali V P",
+    "winner_votes": 67988,
+    "runner_up": "Vadivel Ravanan S",
+    "runner_votes": 51003,
+    "margin": 16985
+  },
+  {
+    "constituency": "vedaranyam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "O.S.Manian",
+        "party": "ADMK",
+        "votes": 78719
+      },
+      {
+        "name": "S.K.Vetharathinam",
+        "party": "DMK",
+        "votes": 66390
+      },
+      {
+        "name": "K.Rajendran",
+        "party": "NTK",
+        "votes": 9106
+      },
+      {
+        "name": "P.S.Arumugam",
+        "party": "UNKNOWN",
+        "votes": 1284
+      }
+    ],
+    "winner": "O.S.Manian",
+    "winner_votes": 78719,
+    "runner_up": "S.K.Vetharathinam",
+    "runner_votes": 66390,
+    "margin": 12329
+  },
+  {
+    "constituency": "thiruthuraipoondi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Marimuthu K",
+        "party": "UNKNOWN",
+        "votes": 97092
+      },
+      {
+        "name": "Suresh Kumar C",
+        "party": "ADMK",
+        "votes": 67024
+      },
+      {
+        "name": "Aarthi A",
+        "party": "NTK",
+        "votes": 15362
+      },
+      {
+        "name": "Rajanikanth S",
+        "party": "UNKNOWN",
+        "votes": 3555
+      }
+    ],
+    "winner": "Marimuthu K",
+    "winner_votes": 97092,
+    "runner_up": "Suresh Kumar C",
+    "runner_votes": 67024,
+    "margin": 30068
+  },
+  {
+    "constituency": "mannargudi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Rajaa T R B",
+        "party": "DMK",
+        "votes": 87172
+      },
+      {
+        "name": "Rajamanickam Siva",
+        "party": "ADMK",
+        "votes": 49779
+      },
+      {
+        "name": "Kamaraj S",
+        "party": "UNKNOWN",
+        "votes": 40481
+      },
+      {
+        "name": "Aravindan Rama",
+        "party": "NTK",
+        "votes": 10438
+      },
+      {
+        "name": "Kumaresan T",
+        "party": "IND",
+        "votes": 1845
+      }
+    ],
+    "winner": "Rajaa T R B",
+    "winner_votes": 87172,
+    "runner_up": "Rajamanickam Siva",
+    "runner_votes": 49779,
+    "margin": 37393
+  },
+  {
+    "constituency": "thiruvarur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kalaivanan Poondi K.",
+        "party": "DMK",
+        "votes": 108906
+      },
+      {
+        "name": "Pannerselvam A.N.R.",
+        "party": "ADMK",
+        "votes": 57732
+      },
+      {
+        "name": "Vinothini R.",
+        "party": "NTK",
+        "votes": 26300
+      },
+      {
+        "name": "Naseema Banu M.A.",
+        "party": "UNKNOWN",
+        "votes": 6364
+      },
+      {
+        "name": "Kabilarasan P.",
+        "party": "MNM",
+        "votes": 4068
+      }
+    ],
+    "winner": "Kalaivanan Poondi K.",
+    "winner_votes": 108906,
+    "runner_up": "Pannerselvam A.N.R.",
+    "runner_votes": 57732,
+    "margin": 51174
+  },
+  {
+    "constituency": "nannilam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kamaraj R",
+        "party": "ADMK",
+        "votes": 103637
+      },
+      {
+        "name": "Jothiraman S",
+        "party": "DMK",
+        "votes": 99213
+      },
+      {
+        "name": "Fathima Farhana S",
+        "party": "NTK",
+        "votes": 13419
+      },
+      {
+        "name": "Ramachandran N",
+        "party": "UNKNOWN",
+        "votes": 2076
+      }
+    ],
+    "winner": "Kamaraj R",
+    "winner_votes": 103637,
+    "runner_up": "Jothiraman S",
+    "runner_votes": 99213,
+    "margin": 4424
+  },
+  {
+    "constituency": "thiruvidaimarudur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Chezhiaan, Govi.",
+        "party": "DMK",
+        "votes": 95763
+      },
+      {
+        "name": "Union Veeramani, S.",
+        "party": "ADMK",
+        "votes": 85083
+      },
+      {
+        "name": "Divya Bharathi, M.",
+        "party": "NTK",
+        "votes": 11176
+      },
+      {
+        "name": "Puratchi Mani, M.",
+        "party": "BSP",
+        "votes": 1839
+      },
+      {
+        "name": "Kudanthai Arasan, J.",
+        "party": "UNKNOWN",
+        "votes": 1746
+      }
+    ],
+    "winner": "Chezhiaan, Govi.",
+    "winner_votes": 95763,
+    "runner_up": "Union Veeramani, S.",
+    "runner_votes": 85083,
+    "margin": 10680
+  },
+  {
+    "constituency": "kumbakonam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Anbalagan, G.",
+        "party": "DMK",
+        "votes": 96057
+      },
+      {
+        "name": "Srithar Vandayar, G.M.",
+        "party": "ADMK",
+        "votes": 74674
+      },
+      {
+        "name": "Anandh, M.",
+        "party": "NTK",
+        "votes": 12480
+      },
+      {
+        "name": "Balamurugan, S.",
+        "party": "UNKNOWN",
+        "votes": 6523
+      },
+      {
+        "name": "Gopalakrishnan, G.",
+        "party": "MNM",
+        "votes": 5276
+      }
+    ],
+    "winner": "Anbalagan, G.",
+    "winner_votes": 96057,
+    "runner_up": "Srithar Vandayar, G.M.",
+    "runner_votes": 74674,
+    "margin": 21383
+  },
+  {
+    "constituency": "papanasam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Dr.Jawahirullah, M.H.",
+        "party": "DMK",
+        "votes": 86567
+      },
+      {
+        "name": "Gopinathan, K.",
+        "party": "ADMK",
+        "votes": 70294
+      },
+      {
+        "name": "Rengasamy, M.",
+        "party": "UNKNOWN",
+        "votes": 19778
+      },
+      {
+        "name": "Krishnakumar, N.",
+        "party": "NTK",
+        "votes": 14724
+      },
+      {
+        "name": "Shantha, K.",
+        "party": "MNM",
+        "votes": 2032
+      }
+    ],
+    "winner": "Dr.Jawahirullah, M.H.",
+    "winner_votes": 86567,
+    "runner_up": "Gopinathan, K.",
+    "runner_votes": 70294,
+    "margin": 16273
+  },
+  {
+    "constituency": "thiruvaiyaru",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Durai.Chandrasekaran",
+        "party": "DMK",
+        "votes": 103210
+      },
+      {
+        "name": "Venkatesan, S.",
+        "party": "BJP",
+        "votes": 49560
+      },
+      {
+        "name": "Karthikeyan, V.",
+        "party": "UNKNOWN",
+        "votes": 37469
+      },
+      {
+        "name": "Senthilnathan, D.",
+        "party": "NTK",
+        "votes": 15820
+      },
+      {
+        "name": "Uthirapathi, G.",
+        "party": "UNKNOWN",
+        "votes": 1215
+      }
+    ],
+    "winner": "Durai.Chandrasekaran",
+    "winner_votes": 103210,
+    "runner_up": "Venkatesan, S.",
+    "runner_votes": 49560,
+    "margin": 53650
+  },
+  {
+    "constituency": "thanjavur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Neelamegam, T.K.G.",
+        "party": "DMK",
+        "votes": 103772
+      },
+      {
+        "name": "Arivudainambi, V.",
+        "party": "ADMK",
+        "votes": 56623
+      },
+      {
+        "name": "Subadevi, R.",
+        "party": "NTK",
+        "votes": 17366
+      },
+      {
+        "name": "Sundaramohan, G.",
+        "party": "MNM",
+        "votes": 9681
+      },
+      {
+        "name": "Dr.Ramanathan, P.",
+        "party": "DMDK",
+        "votes": 4246
+      }
+    ],
+    "winner": "Neelamegam, T.K.G.",
+    "winner_votes": 103772,
+    "runner_up": "Arivudainambi, V.",
+    "runner_votes": 56623,
+    "margin": 47149
+  },
+  {
+    "constituency": "orathanadu",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Vaithilingam, R.",
+        "party": "ADMK",
+        "votes": 90063
+      },
+      {
+        "name": "Ramchandran, M.",
+        "party": "DMK",
+        "votes": 61228
+      },
+      {
+        "name": "Sekar, M.",
+        "party": "UNKNOWN",
+        "votes": 26022
+      },
+      {
+        "name": "Kandhasamy, M.",
+        "party": "NTK",
+        "votes": 9050
+      },
+      {
+        "name": "Mookkaiyan, V.",
+        "party": "IND",
+        "votes": 2041
+      }
+    ],
+    "winner": "Vaithilingam, R.",
+    "winner_votes": 90063,
+    "runner_up": "Ramchandran, M.",
+    "runner_votes": 61228,
+    "margin": 28835
+  },
+  {
+    "constituency": "pattukkottai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Annadurai, K.",
+        "party": "DMK",
+        "votes": 79065
+      },
+      {
+        "name": "Rengarajan, N.R.",
+        "party": "ADMK",
+        "votes": 53796
+      },
+      {
+        "name": "Balakrishnan, V.",
+        "party": "IND",
+        "votes": 23771
+      },
+      {
+        "name": "Keerthika Anbu",
+        "party": "NTK",
+        "votes": 10730
+      },
+      {
+        "name": "Selvam, S.D.S.",
+        "party": "UNKNOWN",
+        "votes": 5223
+      }
+    ],
+    "winner": "Annadurai, K.",
+    "winner_votes": 79065,
+    "runner_up": "Rengarajan, N.R.",
+    "runner_votes": 53796,
+    "margin": 25269
+  },
+  {
+    "constituency": "peravurani",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ashokkumar, N.",
+        "party": "DMK",
+        "votes": 89130
+      },
+      {
+        "name": "Thirugnanasambandam, S.V.",
+        "party": "ADMK",
+        "votes": 65627
+      },
+      {
+        "name": "Delipan, K.",
+        "party": "NTK",
+        "votes": 12154
+      },
+      {
+        "name": "Sivakumar, M.",
+        "party": "DMDK",
+        "votes": 1623
+      }
+    ],
+    "winner": "Ashokkumar, N.",
+    "winner_votes": 89130,
+    "runner_up": "Thirugnanasambandam, S.V.",
+    "runner_votes": 65627,
+    "margin": 23503
+  },
+  {
+    "constituency": "gandarvakkottai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "M.Chinnadurai",
+        "party": "UNKNOWN",
+        "votes": 69710
+      },
+      {
+        "name": "S.Jayabharathi",
+        "party": "ADMK",
+        "votes": 56989
+      },
+      {
+        "name": "P.Lenin",
+        "party": "UNKNOWN",
+        "votes": 12840
+      },
+      {
+        "name": "M.Ramila",
+        "party": "NTK",
+        "votes": 12661
+      },
+      {
+        "name": "P.Asaithambi",
+        "party": "UNKNOWN",
+        "votes": 1271
+      }
+    ],
+    "winner": "M.Chinnadurai",
+    "winner_votes": 69710,
+    "runner_up": "S.Jayabharathi",
+    "runner_votes": 56989,
+    "margin": 12721
+  },
+  {
+    "constituency": "viralimalai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Vijaya Basker C",
+        "party": "ADMK",
+        "votes": 102179
+      },
+      {
+        "name": "Palaniappan",
+        "party": "DMK",
+        "votes": 78581
+      },
+      {
+        "name": "Azhagu Meena P",
+        "party": "NTK",
+        "votes": 7035
+      },
+      {
+        "name": "Karthi Prabhakaran O",
+        "party": "UNKNOWN",
+        "votes": 1228
+      }
+    ],
+    "winner": "Vijaya Basker C",
+    "winner_votes": 102179,
+    "runner_up": "Palaniappan",
+    "runner_votes": 78581,
+    "margin": 23598
+  },
+  {
+    "constituency": "pudukkottai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "V . Muthuraja",
+        "party": "DMK",
+        "votes": 85802
+      },
+      {
+        "name": "Karthik Thondaiman",
+        "party": "ADMK",
+        "votes": 72801
+      },
+      {
+        "name": "Sasikumar",
+        "party": "NTK",
+        "votes": 11503
+      },
+      {
+        "name": "S . Moorthy",
+        "party": "MNM",
+        "votes": 3948
+      },
+      {
+        "name": "M . Subramanian",
+        "party": "DMDK",
+        "votes": 1873
+      }
+    ],
+    "winner": "V . Muthuraja",
+    "winner_votes": 85802,
+    "runner_up": "Karthik Thondaiman",
+    "runner_votes": 72801,
+    "margin": 13001
+  },
+  {
+    "constituency": "thirumayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Regupathy",
+        "party": "DMK",
+        "votes": 71349
+      },
+      {
+        "name": "P.K.Vairamuthu",
+        "party": "ADMK",
+        "votes": 69967
+      },
+      {
+        "name": "K.Selvakumar",
+        "party": "IND",
+        "votes": 15144
+      },
+      {
+        "name": "U.Sivaraman",
+        "party": "NTK",
+        "votes": 11061
+      },
+      {
+        "name": "S.Muniaraju",
+        "party": "UNKNOWN",
+        "votes": 1503
+      }
+    ],
+    "winner": "S.Regupathy",
+    "winner_votes": 71349,
+    "runner_up": "P.K.Vairamuthu",
+    "runner_votes": 69967,
+    "margin": 1382
+  },
+  {
+    "constituency": "alangudi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Siva.V.Meyyanathan",
+        "party": "DMK",
+        "votes": 87935
+      },
+      {
+        "name": "Dharma Thangavel",
+        "party": "ADMK",
+        "votes": 62088
+      },
+      {
+        "name": "C.Thiruchelvam",
+        "party": "NTK",
+        "votes": 15477
+      },
+      {
+        "name": "D.Vidangar",
+        "party": "UNKNOWN",
+        "votes": 2924
+      },
+      {
+        "name": "N.Vairavan",
+        "party": "MNM",
+        "votes": 1230
+      }
+    ],
+    "winner": "Siva.V.Meyyanathan",
+    "winner_votes": 87935,
+    "runner_up": "Dharma Thangavel",
+    "runner_votes": 62088,
+    "margin": 25847
+  },
+  {
+    "constituency": "aranthangi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ramachandran T",
+        "party": "INC",
+        "votes": 81835
+      },
+      {
+        "name": "Rajanayagam M",
+        "party": "ADMK",
+        "votes": 50942
+      },
+      {
+        "name": "Humayun Kabir M I",
+        "party": "NTK",
+        "votes": 18460
+      },
+      {
+        "name": "Sivashanmugam K",
+        "party": "UNKNOWN",
+        "votes": 4699
+      },
+      {
+        "name": "Velraj. K P",
+        "party": "IND",
+        "votes": 3164
+      }
+    ],
+    "winner": "Ramachandran T",
+    "winner_votes": 81835,
+    "runner_up": "Rajanayagam M",
+    "runner_votes": 50942,
+    "margin": 30893
+  },
+  {
+    "constituency": "karaikudi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "S.Mangudi",
+        "party": "INC",
+        "votes": 75954
+      },
+      {
+        "name": "H.Raja",
+        "party": "BJP",
+        "votes": 54365
+      },
+      {
+        "name": "Dherpoki V Pandi",
+        "party": "UNKNOWN",
+        "votes": 44864
+      },
+      {
+        "name": "N.Durai Manickam",
+        "party": "NTK",
+        "votes": 23872
+      },
+      {
+        "name": "S.Rajkumar",
+        "party": "MNM",
+        "votes": 9737
+      }
+    ],
+    "winner": "S.Mangudi",
+    "winner_votes": 75954,
+    "runner_up": "H.Raja",
+    "runner_votes": 54365,
+    "margin": 21589
+  },
+  {
+    "constituency": "tiruppattur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kr.Periyakaruppan",
+        "party": "DMK",
+        "votes": 103682
+      },
+      {
+        "name": "Marudhu Alaguraj",
+        "party": "ADMK",
+        "votes": 66308
+      },
+      {
+        "name": "Kottaikumar",
+        "party": "NTK",
+        "votes": 14571
+      },
+      {
+        "name": "C.Paramasivam",
+        "party": "IND",
+        "votes": 13202
+      },
+      {
+        "name": "K.K.Umadhevan",
+        "party": "UNKNOWN",
+        "votes": 7448
+      }
+    ],
+    "winner": "Kr.Periyakaruppan",
+    "winner_votes": 103682,
+    "runner_up": "Marudhu Alaguraj",
+    "runner_votes": 66308,
+    "margin": 37374
+  },
+  {
+    "constituency": "sivaganga",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Pr. Senthilnathan",
+        "party": "ADMK",
+        "votes": 82153
+      },
+      {
+        "name": "S. Gunasekaran",
+        "party": "UNKNOWN",
+        "votes": 70900
+      },
+      {
+        "name": "R. Mallika",
+        "party": "NTK",
+        "votes": 22500
+      },
+      {
+        "name": "K. Anbarasan",
+        "party": "UNKNOWN",
+        "votes": 19824
+      },
+      {
+        "name": "Joseph. C",
+        "party": "MNM",
+        "votes": 2105
+      }
+    ],
+    "winner": "Pr. Senthilnathan",
+    "winner_votes": 82153,
+    "runner_up": "S. Gunasekaran",
+    "runner_votes": 70900,
+    "margin": 11253
+  },
+  {
+    "constituency": "manamadurai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Tamilarasi A.",
+        "party": "DMK",
+        "votes": 89364
+      },
+      {
+        "name": "Nagarajan S.",
+        "party": "ADMK",
+        "votes": 75273
+      },
+      {
+        "name": "Shanmugapriya M.",
+        "party": "NTK",
+        "votes": 23228
+      },
+      {
+        "name": "Mariappankennady S.",
+        "party": "UNKNOWN",
+        "votes": 10231
+      },
+      {
+        "name": "Sivasankari P.",
+        "party": "MNM",
+        "votes": 2257
+      }
+    ],
+    "winner": "Tamilarasi A.",
+    "winner_votes": 89364,
+    "runner_up": "Nagarajan S.",
+    "runner_votes": 75273,
+    "margin": 14091
+  },
+  {
+    "constituency": "melur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Periyapullan @ Selvam P.",
+        "party": "ADMK",
+        "votes": 83344
+      },
+      {
+        "name": "Ravichandran T.",
+        "party": "INC",
+        "votes": 48182
+      },
+      {
+        "name": "Selvaraj A.",
+        "party": "UNKNOWN",
+        "votes": 34262
+      },
+      {
+        "name": "Karuppusamy P.",
+        "party": "NTK",
+        "votes": 10669
+      },
+      {
+        "name": "Kathiresan K.",
+        "party": "MNM",
+        "votes": 2176
+      }
+    ],
+    "winner": "Periyapullan @ Selvam P.",
+    "winner_votes": 83344,
+    "runner_up": "Ravichandran T.",
+    "runner_votes": 48182,
+    "margin": 35162
+  },
+  {
+    "constituency": "madurai east",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Moorthy P",
+        "party": "DMK",
+        "votes": 122729
+      },
+      {
+        "name": "Gopalakrishnan R",
+        "party": "ADMK",
+        "votes": 73125
+      },
+      {
+        "name": "Latha J",
+        "party": "NTK",
+        "votes": 17668
+      },
+      {
+        "name": "Muthukrishnan I",
+        "party": "MNM",
+        "votes": 11993
+      },
+      {
+        "name": "Saravanan T",
+        "party": "UNKNOWN",
+        "votes": 8739
+      }
+    ],
+    "winner": "Moorthy P",
+    "winner_votes": 122729,
+    "runner_up": "Gopalakrishnan R",
+    "runner_votes": 73125,
+    "margin": 49604
+  },
+  {
+    "constituency": "sholavandan",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Venkatesan A",
+        "party": "DMK",
+        "votes": 84240
+      },
+      {
+        "name": "Manickam K",
+        "party": "ADMK",
+        "votes": 67195
+      },
+      {
+        "name": "Sengannan G",
+        "party": "NTK",
+        "votes": 13936
+      },
+      {
+        "name": "Jeyalakshmi M",
+        "party": "DMDK",
+        "votes": 3582
+      },
+      {
+        "name": "Yoganathan S",
+        "party": "MNM",
+        "votes": 3031
+      }
+    ],
+    "winner": "Venkatesan A",
+    "winner_votes": 84240,
+    "runner_up": "Manickam K",
+    "runner_votes": 67195,
+    "margin": 17045
+  },
+  {
+    "constituency": "madurai north",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Thalapathi G",
+        "party": "DMK",
+        "votes": 73010
+      },
+      {
+        "name": "Saravanan P",
+        "party": "BJP",
+        "votes": 50094
+      },
+      {
+        "name": "Anbarasi S",
+        "party": "NTK",
+        "votes": 15311
+      },
+      {
+        "name": "Alagar M",
+        "party": "MNM",
+        "votes": 12102
+      },
+      {
+        "name": "Jeyapal M",
+        "party": "UNKNOWN",
+        "votes": 3280
+      }
+    ],
+    "winner": "Thalapathi G",
+    "winner_votes": 73010,
+    "runner_up": "Saravanan P",
+    "runner_votes": 50094,
+    "margin": 22916
+  },
+  {
+    "constituency": "madurai south",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Boominathan.M",
+        "party": "DMK",
+        "votes": 62812
+      },
+      {
+        "name": "Saravanan. S.S",
+        "party": "ADMK",
+        "votes": 56297
+      },
+      {
+        "name": "Eswaran.G",
+        "party": "MNM",
+        "votes": 12821
+      },
+      {
+        "name": "Abbas.M",
+        "party": "NTK",
+        "votes": 10483
+      },
+      {
+        "name": "Raajalingam.Sha",
+        "party": "UNKNOWN",
+        "votes": 2672
+      }
+    ],
+    "winner": "Boominathan.M",
+    "winner_votes": 62812,
+    "runner_up": "Saravanan. S.S",
+    "runner_votes": 56297,
+    "margin": 6515
+  },
+  {
+    "constituency": "madurai central",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Palanivel Thiaga Rajan",
+        "party": "DMK",
+        "votes": 73205
+      },
+      {
+        "name": "Jothi Muthuramalingam N",
+        "party": "ADMK",
+        "votes": 39029
+      },
+      {
+        "name": "Mani B",
+        "party": "MNM",
+        "votes": 14495
+      },
+      {
+        "name": "Pandiammal J",
+        "party": "NTK",
+        "votes": 11215
+      },
+      {
+        "name": "Kremmer Suresh",
+        "party": "IND",
+        "votes": 4907
+      }
+    ],
+    "winner": "Palanivel Thiaga Rajan",
+    "winner_votes": 73205,
+    "runner_up": "Jothi Muthuramalingam N",
+    "runner_votes": 39029,
+    "margin": 34176
+  },
+  {
+    "constituency": "madurai west",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Raju. K",
+        "party": "ADMK",
+        "votes": 83883
+      },
+      {
+        "name": "Chinnammal. C",
+        "party": "DMK",
+        "votes": 74762
+      },
+      {
+        "name": "Vetrikumaran. C",
+        "party": "NTK",
+        "votes": 18224
+      },
+      {
+        "name": "Muniyasamy. V",
+        "party": "MNM",
+        "votes": 15849
+      },
+      {
+        "name": "Balachandran. P",
+        "party": "DMDK",
+        "votes": 3417
+      }
+    ],
+    "winner": "Raju. K",
+    "winner_votes": 83883,
+    "runner_up": "Chinnammal. C",
+    "runner_votes": 74762,
+    "margin": 9121
+  },
+  {
+    "constituency": "thiruparankundram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Rajanchellappa, V.V.",
+        "party": "ADMK",
+        "votes": 103683
+      },
+      {
+        "name": "Ponnuthai",
+        "party": "UNKNOWN",
+        "votes": 74194
+      },
+      {
+        "name": "Revathy, R.",
+        "party": "NTK",
+        "votes": 22722
+      },
+      {
+        "name": "Bharanirajan, M.",
+        "party": "MNM",
+        "votes": 16750
+      },
+      {
+        "name": "David Annadurai, K.",
+        "party": "UNKNOWN",
+        "votes": 10190
+      }
+    ],
+    "winner": "Rajanchellappa, V.V.",
+    "winner_votes": 103683,
+    "runner_up": "Ponnuthai",
+    "runner_votes": 74194,
+    "margin": 29489
+  },
+  {
+    "constituency": "thirumangalam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Udhayakumar R B",
+        "party": "ADMK",
+        "votes": 100338
+      },
+      {
+        "name": "Manimaran M",
+        "party": "DMK",
+        "votes": 86251
+      },
+      {
+        "name": "Athi Narayanan K",
+        "party": "UNKNOWN",
+        "votes": 13780
+      },
+      {
+        "name": "Saral M",
+        "party": "NTK",
+        "votes": 11593
+      },
+      {
+        "name": "Ramkumar M",
+        "party": "MNM",
+        "votes": 2775
+      }
+    ],
+    "winner": "Udhayakumar R B",
+    "winner_votes": 100338,
+    "runner_up": "Manimaran M",
+    "runner_votes": 86251,
+    "margin": 14087
+  },
+  {
+    "constituency": "usilampatti",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ayyappan P",
+        "party": "ADMK",
+        "votes": 71255
+      },
+      {
+        "name": "Kathiravan P V",
+        "party": "DMK",
+        "votes": 63778
+      },
+      {
+        "name": "Mahendran I",
+        "party": "UNKNOWN",
+        "votes": 55491
+      },
+      {
+        "name": "Iyndhukovilan G",
+        "party": "NTK",
+        "votes": 15357
+      },
+      {
+        "name": "Arumugam K",
+        "party": "IND",
+        "votes": 1247
+      }
+    ],
+    "winner": "Ayyappan P",
+    "winner_votes": 71255,
+    "runner_up": "Kathiravan P V",
+    "runner_votes": 63778,
+    "margin": 7477
+  },
+  {
+    "constituency": "andipatti",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "A.Maharajan",
+        "party": "DMK",
+        "votes": 93541
+      },
+      {
+        "name": "A.Logirajan",
+        "party": "ADMK",
+        "votes": 85003
+      },
+      {
+        "name": "R.Jeyakumar",
+        "party": "UNKNOWN",
+        "votes": 11896
+      },
+      {
+        "name": "A.Jeyakumar",
+        "party": "NTK",
+        "votes": 11216
+      },
+      {
+        "name": "S.Gunasekaran",
+        "party": "MNM",
+        "votes": 3010
+      }
+    ],
+    "winner": "A.Maharajan",
+    "winner_votes": 93541,
+    "runner_up": "A.Logirajan",
+    "runner_votes": 85003,
+    "margin": 8538
+  },
+  {
+    "constituency": "periyakulam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.S.Saravanakumaar",
+        "party": "DMK",
+        "votes": 92251
+      },
+      {
+        "name": "M Murugan",
+        "party": "ADMK",
+        "votes": 70930
+      },
+      {
+        "name": "Dr.K.Kathirkamu",
+        "party": "UNKNOWN",
+        "votes": 16424
+      },
+      {
+        "name": "Vimala",
+        "party": "NTK",
+        "votes": 11794
+      },
+      {
+        "name": "S.Pandiyarajan",
+        "party": "MNM",
+        "votes": 5680
+      }
+    ],
+    "winner": "K.S.Saravanakumaar",
+    "winner_votes": 92251,
+    "runner_up": "M Murugan",
+    "runner_votes": 70930,
+    "margin": 21321
+  },
+  {
+    "constituency": "bodinayakanur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "O.Panneerselvam",
+        "party": "ADMK",
+        "votes": 100050
+      },
+      {
+        "name": "Thangatamilselvan",
+        "party": "DMK",
+        "votes": 89029
+      },
+      {
+        "name": "M.Prem Chandar",
+        "party": "NTK",
+        "votes": 11114
+      },
+      {
+        "name": "M.Muthusamy",
+        "party": "UNKNOWN",
+        "votes": 5649
+      },
+      {
+        "name": "P.Ganesh Kumar",
+        "party": "MNM",
+        "votes": 4128
+      }
+    ],
+    "winner": "O.Panneerselvam",
+    "winner_votes": 100050,
+    "runner_up": "Thangatamilselvan",
+    "runner_votes": 89029,
+    "margin": 11021
+  },
+  {
+    "constituency": "cumbum",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "N.Eramakrishnan",
+        "party": "DMK",
+        "votes": 104800
+      },
+      {
+        "name": "Syedukhan.S.P.M",
+        "party": "ADMK",
+        "votes": 62387
+      },
+      {
+        "name": "Suresh.P",
+        "party": "UNKNOWN",
+        "votes": 14536
+      },
+      {
+        "name": "Anish Fathima. A",
+        "party": "NTK",
+        "votes": 12347
+      },
+      {
+        "name": "Venkidesh.N",
+        "party": "MNM",
+        "votes": 4647
+      }
+    ],
+    "winner": "N.Eramakrishnan",
+    "winner_votes": 104800,
+    "runner_up": "Syedukhan.S.P.M",
+    "runner_votes": 62387,
+    "margin": 42413
+  },
+  {
+    "constituency": "rajapalayam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Thangapandian S.",
+        "party": "DMK",
+        "votes": 74158
+      },
+      {
+        "name": "Rajenthrabhalaji K.T",
+        "party": "ADMK",
+        "votes": 70260
+      },
+      {
+        "name": "Jeyaraj V.",
+        "party": "NTK",
+        "votes": 15601
+      },
+      {
+        "name": "Kalimuthu K.",
+        "party": "UNKNOWN",
+        "votes": 7664
+      },
+      {
+        "name": "Vivekananthan S.",
+        "party": "MNM",
+        "votes": 4057
+      }
+    ],
+    "winner": "Thangapandian S.",
+    "winner_votes": 74158,
+    "runner_up": "Rajenthrabhalaji K.T",
+    "runner_votes": 70260,
+    "margin": 3898
+  },
+  {
+    "constituency": "srivilliputhur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Manraj, E.M.",
+        "party": "ADMK",
+        "votes": 70475
+      },
+      {
+        "name": "Madhavarao, P.S.W.",
+        "party": "INC",
+        "votes": 57737
+      },
+      {
+        "name": "Sangeethapriya, S.",
+        "party": "UNKNOWN",
+        "votes": 23682
+      },
+      {
+        "name": "Abinaya, B.",
+        "party": "NTK",
+        "votes": 20348
+      },
+      {
+        "name": "Shanthi, S.",
+        "party": "UNKNOWN",
+        "votes": 4985
+      }
+    ],
+    "winner": "Manraj, E.M.",
+    "winner_votes": 70475,
+    "runner_up": "Madhavarao, P.S.W.",
+    "runner_votes": 57737,
+    "margin": 12738
+  },
+  {
+    "constituency": "sattur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Raghuraman, A.R.R.",
+        "party": "DMK",
+        "votes": 74174
+      },
+      {
+        "name": "Ravichandhran, R.K.",
+        "party": "ADMK",
+        "votes": 62995
+      },
+      {
+        "name": "Rajavarman, M.S.R.",
+        "party": "UNKNOWN",
+        "votes": 32916
+      },
+      {
+        "name": "Pandi, K.",
+        "party": "NTK",
+        "votes": 12626
+      },
+      {
+        "name": "Bharathi, M.",
+        "party": "IJK",
+        "votes": 1751
+      }
+    ],
+    "winner": "Raghuraman, A.R.R.",
+    "winner_votes": 74174,
+    "runner_up": "Ravichandhran, R.K.",
+    "runner_votes": 62995,
+    "margin": 11179
+  },
+  {
+    "constituency": "sivakasi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ashokan.G",
+        "party": "INC",
+        "votes": 78947
+      },
+      {
+        "name": "Lakshmi Ganesan",
+        "party": "ADMK",
+        "votes": 61628
+      },
+      {
+        "name": "Kanagapriya.R",
+        "party": "NTK",
+        "votes": 20865
+      },
+      {
+        "name": "Samikkalai.G",
+        "party": "UNKNOWN",
+        "votes": 9893
+      },
+      {
+        "name": "Mugunthan.S",
+        "party": "MNM",
+        "votes": 6090
+      }
+    ],
+    "winner": "Ashokan.G",
+    "winner_votes": 78947,
+    "runner_up": "Lakshmi Ganesan",
+    "runner_votes": 61628,
+    "margin": 17319
+  },
+  {
+    "constituency": "virudhunagar",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Seenivasan A.R.R",
+        "party": "DMK",
+        "votes": 73297
+      },
+      {
+        "name": "Pandurangan G",
+        "party": "BJP",
+        "votes": 51958
+      },
+      {
+        "name": "Selvakumar V.R",
+        "party": "NTK",
+        "votes": 14311
+      },
+      {
+        "name": "Thangaraj M",
+        "party": "UNKNOWN",
+        "votes": 10783
+      },
+      {
+        "name": "Manimaran N",
+        "party": "UNKNOWN",
+        "votes": 5054
+      }
+    ],
+    "winner": "Seenivasan A.R.R",
+    "winner_votes": 73297,
+    "runner_up": "Pandurangan G",
+    "runner_votes": 51958,
+    "margin": 21339
+  },
+  {
+    "constituency": "aruppukkottai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "K.K.S.S.R.Ramachandran",
+        "party": "DMK",
+        "votes": 91040
+      },
+      {
+        "name": "Vaigaichelvan",
+        "party": "ADMK",
+        "votes": 52006
+      },
+      {
+        "name": "Uma",
+        "party": "NTK",
+        "votes": 12392
+      },
+      {
+        "name": "V.Umadevi",
+        "party": "MNM",
+        "votes": 7638
+      },
+      {
+        "name": "R.Ramesh",
+        "party": "DMDK",
+        "votes": 2532
+      }
+    ],
+    "winner": "K.K.S.S.R.Ramachandran",
+    "winner_votes": 91040,
+    "runner_up": "Vaigaichelvan",
+    "runner_votes": 52006,
+    "margin": 39034
+  },
+  {
+    "constituency": "tiruchuli",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Thangam Thenarasu",
+        "party": "DMK",
+        "votes": 102225
+      },
+      {
+        "name": "Rajasekar S",
+        "party": "ADMK",
+        "votes": 41233
+      },
+      {
+        "name": "Anandhajothi A",
+        "party": "NTK",
+        "votes": 13787
+      },
+      {
+        "name": "Sivasamy K K",
+        "party": "UNKNOWN",
+        "votes": 6441
+      },
+      {
+        "name": "Arunkumar V",
+        "party": "IND",
+        "votes": 2492
+      }
+    ],
+    "winner": "Thangam Thenarasu",
+    "winner_votes": 102225,
+    "runner_up": "Rajasekar S",
+    "runner_votes": 41233,
+    "margin": 60992
+  },
+  {
+    "constituency": "paramakudi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Murugesan S",
+        "party": "DMK",
+        "votes": 84864
+      },
+      {
+        "name": "Sadhan Prabhakar N",
+        "party": "ADMK",
+        "votes": 71579
+      },
+      {
+        "name": "Sasikala S",
+        "party": "NTK",
+        "votes": 16430
+      },
+      {
+        "name": "Karuppu Raja M",
+        "party": "MNM",
+        "votes": 3488
+      },
+      {
+        "name": "Selvi U",
+        "party": "DMDK",
+        "votes": 2009
+      }
+    ],
+    "winner": "Murugesan S",
+    "winner_votes": 84864,
+    "runner_up": "Sadhan Prabhakar N",
+    "runner_votes": 71579,
+    "margin": 13285
+  },
+  {
+    "constituency": "tiruvadanai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Rm.Karumanikam",
+        "party": "INC",
+        "votes": 79364
+      },
+      {
+        "name": "Kc.Animuthu",
+        "party": "ADMK",
+        "votes": 65512
+      },
+      {
+        "name": "V.D.N.Anandh B.E.,",
+        "party": "UNKNOWN",
+        "votes": 33426
+      },
+      {
+        "name": "Jawahar",
+        "party": "NTK",
+        "votes": 16501
+      },
+      {
+        "name": "P.Sathyaraj",
+        "party": "MNM",
+        "votes": 2208
+      }
+    ],
+    "winner": "Rm.Karumanikam",
+    "winner_votes": 79364,
+    "runner_up": "Kc.Animuthu",
+    "runner_votes": 65512,
+    "margin": 13852
+  },
+  {
+    "constituency": "ramanathapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "D.Kuppuramu",
+        "party": "BJP",
+        "votes": 60763
+      },
+      {
+        "name": "K.Ilango",
+        "party": "NTK",
+        "votes": 17062
+      },
+      {
+        "name": "P.Malaichamy",
+        "party": "IND",
+        "votes": 10845
+      },
+      {
+        "name": "G.Muniyasamy",
+        "party": "UNKNOWN",
+        "votes": 6776
+      },
+      {
+        "name": "K.P Saravanan",
+        "party": "MNM",
+        "votes": 1996
+      }
+    ],
+    "winner": "D.Kuppuramu",
+    "winner_votes": 60763,
+    "runner_up": "K.Ilango",
+    "runner_votes": 17062,
+    "margin": 43701
+  },
+  {
+    "constituency": "mudhukulathur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "R.S.Rajakannappan",
+        "party": "DMK",
+        "votes": 101901
+      },
+      {
+        "name": "Keerthika Muniyasamy",
+        "party": "ADMK",
+        "votes": 81180
+      },
+      {
+        "name": "M.Murugan",
+        "party": "UNKNOWN",
+        "votes": 19699
+      },
+      {
+        "name": "R.Rahmadnisha",
+        "party": "NTK",
+        "votes": 11234
+      }
+    ],
+    "winner": "R.S.Rajakannappan",
+    "winner_votes": 101901,
+    "runner_up": "Keerthika Muniyasamy",
+    "runner_votes": 81180,
+    "margin": 20721
+  },
+  {
+    "constituency": "vilathikulam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Markandayan V",
+        "party": "DMK",
+        "votes": 90348
+      },
+      {
+        "name": "Chinnappan P",
+        "party": "ADMK",
+        "votes": 51799
+      },
+      {
+        "name": "Balaji R",
+        "party": "NTK",
+        "votes": 11828
+      },
+      {
+        "name": "Seeni Selvi K",
+        "party": "UNKNOWN",
+        "votes": 6657
+      },
+      {
+        "name": "Wilson X",
+        "party": "MNM",
+        "votes": 1520
+      }
+    ],
+    "winner": "Markandayan V",
+    "winner_votes": 90348,
+    "runner_up": "Chinnappan P",
+    "runner_votes": 51799,
+    "margin": 38549
+  },
+  {
+    "constituency": "thoothukkudi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "P.Geetha Jeevan",
+        "party": "DMK",
+        "votes": 92314
+      },
+      {
+        "name": "Sdr Vijayaseelan",
+        "party": "ADMK",
+        "votes": 42004
+      },
+      {
+        "name": "V.Velraj",
+        "party": "NTK",
+        "votes": 30937
+      },
+      {
+        "name": "N.Sundar",
+        "party": "MNM",
+        "votes": 10534
+      },
+      {
+        "name": "U.Chandran",
+        "party": "DMDK",
+        "votes": 4040
+      }
+    ],
+    "winner": "P.Geetha Jeevan",
+    "winner_votes": 92314,
+    "runner_up": "Sdr Vijayaseelan",
+    "runner_votes": 42004,
+    "margin": 50310
+  },
+  {
+    "constituency": "tiruchendur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Anitha R. Radhakrishnan",
+        "party": "DMK",
+        "votes": 88274
+      },
+      {
+        "name": "Radhakrishnan M",
+        "party": "ADMK",
+        "votes": 63011
+      },
+      {
+        "name": "Gloriyan S",
+        "party": "NTK",
+        "votes": 15063
+      },
+      {
+        "name": "Vadamalaipandian S",
+        "party": "UNKNOWN",
+        "votes": 3766
+      },
+      {
+        "name": "Jayanthi M",
+        "party": "MNM",
+        "votes": 1965
+      }
+    ],
+    "winner": "Anitha R. Radhakrishnan",
+    "winner_votes": 88274,
+    "runner_up": "Radhakrishnan M",
+    "runner_votes": 63011,
+    "margin": 25263
+  },
+  {
+    "constituency": "srivaikuntam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Oorvasi Amirtharaj .S",
+        "party": "INC",
+        "votes": 76843
+      },
+      {
+        "name": "S.P.Shunmuganathan",
+        "party": "ADMK",
+        "votes": 59471
+      },
+      {
+        "name": "P.Subbiah Pandian",
+        "party": "NTK",
+        "votes": 12706
+      },
+      {
+        "name": "Eral S. Ramesh",
+        "party": "UNKNOWN",
+        "votes": 10203
+      },
+      {
+        "name": "R.Chandra Sekar",
+        "party": "MNM",
+        "votes": 1355
+      }
+    ],
+    "winner": "Oorvasi Amirtharaj .S",
+    "winner_votes": 76843,
+    "runner_up": "S.P.Shunmuganathan",
+    "runner_votes": 59471,
+    "margin": 17372
+  },
+  {
+    "constituency": "ottapidaram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Shunmugaiah M C",
+        "party": "DMK",
+        "votes": 73110
+      },
+      {
+        "name": "Mohan P",
+        "party": "ADMK",
+        "votes": 64600
+      },
+      {
+        "name": "Vaikundamari M",
+        "party": "NTK",
+        "votes": 22413
+      },
+      {
+        "name": "Dr.K.Krishnasamy",
+        "party": "UNKNOWN",
+        "votes": 6544
+      },
+      {
+        "name": "Arumuganainar S",
+        "party": "DMDK",
+        "votes": 5327
+      }
+    ],
+    "winner": "Shunmugaiah M C",
+    "winner_votes": 73110,
+    "runner_up": "Mohan P",
+    "runner_votes": 64600,
+    "margin": 8510
+  },
+  {
+    "constituency": "kovilpatti",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Kadambur Raju",
+        "party": "ADMK",
+        "votes": 68556
+      },
+      {
+        "name": "Ttv Dhinakaran",
+        "party": "UNKNOWN",
+        "votes": 56153
+      },
+      {
+        "name": "K.Srinivasan",
+        "party": "UNKNOWN",
+        "votes": 37380
+      },
+      {
+        "name": "M.Gomathi",
+        "party": "NTK",
+        "votes": 9213
+      },
+      {
+        "name": "K.Kathiravan",
+        "party": "MNM",
+        "votes": 3667
+      }
+    ],
+    "winner": "Kadambur Raju",
+    "winner_votes": 68556,
+    "runner_up": "Ttv Dhinakaran",
+    "runner_votes": 56153,
+    "margin": 12403
+  },
+  {
+    "constituency": "sankarankovil",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Raja E",
+        "party": "DMK",
+        "votes": 71347
+      },
+      {
+        "name": "Rajalakshmi V M",
+        "party": "ADMK",
+        "votes": 66050
+      },
+      {
+        "name": "Annadurai R",
+        "party": "UNKNOWN",
+        "votes": 22682
+      },
+      {
+        "name": "Mahendrakumari P",
+        "party": "NTK",
+        "votes": 13851
+      },
+      {
+        "name": "Prabhu K",
+        "party": "MNM",
+        "votes": 2338
+      }
+    ],
+    "winner": "Raja E",
+    "winner_votes": 71347,
+    "runner_up": "Rajalakshmi V M",
+    "runner_votes": 66050,
+    "margin": 5297
+  },
+  {
+    "constituency": "vasudevanallur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Manoharan A",
+        "party": "ADMK",
+        "votes": 66363
+      },
+      {
+        "name": "Mathivanan S S",
+        "party": "NTK",
+        "votes": 16731
+      },
+      {
+        "name": "Thangaraj S",
+        "party": "UNKNOWN",
+        "votes": 13376
+      },
+      {
+        "name": "Petchiammal V",
+        "party": "UNKNOWN",
+        "votes": 3651
+      },
+      {
+        "name": "Chinnasamy M",
+        "party": "MNM",
+        "votes": 2139
+      }
+    ],
+    "winner": "Manoharan A",
+    "winner_votes": 66363,
+    "runner_up": "Mathivanan S S",
+    "runner_votes": 16731,
+    "margin": 49632
+  },
+  {
+    "constituency": "kadayanallur",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "C.Krishnamurali",
+        "party": "ADMK",
+        "votes": 88474
+      },
+      {
+        "name": "K.A.M.Muhammed Abubacker",
+        "party": "UNKNOWN",
+        "votes": 64125
+      },
+      {
+        "name": "S.Ayyaduraipandian",
+        "party": "UNKNOWN",
+        "votes": 34216
+      },
+      {
+        "name": "M.Muthulakshmi",
+        "party": "NTK",
+        "votes": 10136
+      },
+      {
+        "name": "M.Ambikadevi",
+        "party": "MNM",
+        "votes": 1778
+      }
+    ],
+    "winner": "C.Krishnamurali",
+    "winner_votes": 88474,
+    "runner_up": "K.A.M.Muhammed Abubacker",
+    "runner_votes": 64125,
+    "margin": 24349
+  },
+  {
+    "constituency": "tenkasi",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Palani Nadar.S",
+        "party": "INC",
+        "votes": 89315
+      },
+      {
+        "name": "Selva Mohandas Pandian.S",
+        "party": "ADMK",
+        "votes": 88945
+      },
+      {
+        "name": "Vincentraj.R",
+        "party": "NTK",
+        "votes": 15336
+      }
+    ],
+    "winner": "Palani Nadar.S",
+    "winner_votes": 89315,
+    "runner_up": "Selva Mohandas Pandian.S",
+    "runner_votes": 88945,
+    "margin": 370
+  },
+  {
+    "constituency": "alangulam",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Paul Manoj Pandian",
+        "party": "ADMK",
+        "votes": 74153
+      },
+      {
+        "name": "Dr.Poongothai Aladi Aruna",
+        "party": "DMK",
+        "votes": 70614
+      },
+      {
+        "name": "Hari Nadar.A",
+        "party": "IND",
+        "votes": 37727
+      },
+      {
+        "name": "M.Sangeetha Esak",
+        "party": "NTK",
+        "votes": 12519
+      },
+      {
+        "name": "Rajendranathan",
+        "party": "DMDK",
+        "votes": 2816
+      }
+    ],
+    "winner": "Paul Manoj Pandian",
+    "winner_votes": 74153,
+    "runner_up": "Dr.Poongothai Aladi Aruna",
+    "runner_votes": 70614,
+    "margin": 3539
+  },
+  {
+    "constituency": "tirunelveli",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Nainar Nagenthran",
+        "party": "BJP",
+        "votes": 92282
+      },
+      {
+        "name": "Lakshmanan,A.L.S.",
+        "party": "DMK",
+        "votes": 69175
+      },
+      {
+        "name": "Sathya,B.",
+        "party": "NTK",
+        "votes": 19162
+      },
+      {
+        "name": "Mahesh Kannan,A.P.",
+        "party": "UNKNOWN",
+        "votes": 8911
+      },
+      {
+        "name": "Sivakumar,M.",
+        "party": "IND",
+        "votes": 1412
+      }
+    ],
+    "winner": "Nainar Nagenthran",
+    "winner_votes": 92282,
+    "runner_up": "Lakshmanan,A.L.S.",
+    "runner_votes": 69175,
+    "margin": 23107
+  },
+  {
+    "constituency": "ambasamudram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Esakki Subaya",
+        "party": "ADMK",
+        "votes": 85211
+      },
+      {
+        "name": "Avudaiappan R",
+        "party": "DMK",
+        "votes": 68296
+      },
+      {
+        "name": "Shenbaga Valli",
+        "party": "NTK",
+        "votes": 13735
+      },
+      {
+        "name": "C.Rani Ranjitham",
+        "party": "UNKNOWN",
+        "votes": 4194
+      },
+      {
+        "name": "Sengulam Ganesan C",
+        "party": "MNM",
+        "votes": 2807
+      }
+    ],
+    "winner": "Esakki Subaya",
+    "winner_votes": 85211,
+    "runner_up": "Avudaiappan R",
+    "runner_votes": 68296,
+    "margin": 16915
+  },
+  {
+    "constituency": "palayamkottai",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Abdul Wahab .M",
+        "party": "DMK",
+        "votes": 89117
+      },
+      {
+        "name": "Jerald .K.J.C",
+        "party": "ADMK",
+        "votes": 36976
+      },
+      {
+        "name": "Mohamed Mubarak .V.M.S.",
+        "party": "UNKNOWN",
+        "votes": 12241
+      },
+      {
+        "name": "Fathima .A",
+        "party": "NTK",
+        "votes": 11665
+      },
+      {
+        "name": "Premnath. D",
+        "party": "MNM",
+        "votes": 8107
+      }
+    ],
+    "winner": "Abdul Wahab .M",
+    "winner_votes": 89117,
+    "runner_up": "Jerald .K.J.C",
+    "runner_votes": 36976,
+    "margin": 52141
+  },
+  {
+    "constituency": "nanguneri",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Ruby R Manoharan",
+        "party": "INC",
+        "votes": 75902
+      },
+      {
+        "name": "Ganesaraja, N.",
+        "party": "ADMK",
+        "votes": 59416
+      },
+      {
+        "name": "Paramasiva Iyyappan, S.",
+        "party": "UNKNOWN",
+        "votes": 31870
+      },
+      {
+        "name": "Veerapandi, P.",
+        "party": "NTK",
+        "votes": 17654
+      },
+      {
+        "name": "Kathiravan, T.",
+        "party": "IND",
+        "votes": 1154
+      }
+    ],
+    "winner": "Ruby R Manoharan",
+    "winner_votes": 75902,
+    "runner_up": "Ganesaraja, N.",
+    "runner_votes": 59416,
+    "margin": 16486
+  },
+  {
+    "constituency": "radhapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "M.Appavu",
+        "party": "DMK",
+        "votes": 82331
+      },
+      {
+        "name": "I.S.Inbadurai",
+        "party": "ADMK",
+        "votes": 76406
+      },
+      {
+        "name": "R.Jesu Dhasan",
+        "party": "NTK",
+        "votes": 19371
+      },
+      {
+        "name": "K.Jeyabalan",
+        "party": "DMDK",
+        "votes": 2432
+      },
+      {
+        "name": "G.Deva Peran",
+        "party": "IND",
+        "votes": 1224
+      }
+    ],
+    "winner": "M.Appavu",
+    "winner_votes": 82331,
+    "runner_up": "I.S.Inbadurai",
+    "runner_votes": 76406,
+    "margin": 5925
+  },
+  {
+    "constituency": "kanniyakumari",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Thalavai Sundaram N.",
+        "party": "ADMK",
+        "votes": 109828
+      },
+      {
+        "name": "Austin S.",
+        "party": "DMK",
+        "votes": 93618
+      },
+      {
+        "name": "Sasikala R.",
+        "party": "NTK",
+        "votes": 14197
+      },
+      {
+        "name": "Selvakumar P.T.",
+        "party": "MNM",
+        "votes": 3109
+      },
+      {
+        "name": "Senthil Murugan P.",
+        "party": "UNKNOWN",
+        "votes": 1599
+      }
+    ],
+    "winner": "Thalavai Sundaram N.",
+    "winner_votes": 109828,
+    "runner_up": "Austin S.",
+    "runner_votes": 93618,
+    "margin": 16210
+  },
+  {
+    "constituency": "nagercoil",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Gandhi M.R.",
+        "party": "BJP",
+        "votes": 88804
+      },
+      {
+        "name": "Suresh Rajan N.",
+        "party": "DMK",
+        "votes": 77135
+      },
+      {
+        "name": "Vijayaragavan",
+        "party": "NTK",
+        "votes": 10753
+      },
+      {
+        "name": "Maria Jacob Stani Raja S.",
+        "party": "MNM",
+        "votes": 4037
+      }
+    ],
+    "winner": "Gandhi M.R.",
+    "winner_votes": 88804,
+    "runner_up": "Suresh Rajan N.",
+    "runner_votes": 77135,
+    "margin": 11669
+  },
+  {
+    "constituency": "colachal",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Prince J.G.",
+        "party": "INC",
+        "votes": 90681
+      },
+      {
+        "name": "Ramesh P.",
+        "party": "BJP",
+        "votes": 65849
+      },
+      {
+        "name": "Antony Aslin J.",
+        "party": "NTK",
+        "votes": 18202
+      },
+      {
+        "name": "Lathis Mary S.",
+        "party": "MNM",
+        "votes": 2127
+      },
+      {
+        "name": "Sivakumar M.",
+        "party": "DMDK",
+        "votes": 1332
+      }
+    ],
+    "winner": "Prince J.G.",
+    "winner_votes": 90681,
+    "runner_up": "Ramesh P.",
+    "runner_votes": 65849,
+    "margin": 24832
+  },
+  {
+    "constituency": "padmanabhapuram",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Mano Thangaraj, T.",
+        "party": "DMK",
+        "votes": 87744
+      },
+      {
+        "name": "John Thankam, D.",
+        "party": "ADMK",
+        "votes": 60859
+      },
+      {
+        "name": "Seelan",
+        "party": "NTK",
+        "votes": 13899
+      },
+      {
+        "name": "Jenkins, D.",
+        "party": "UNKNOWN",
+        "votes": 3234
+      },
+      {
+        "name": "Latha, P.",
+        "party": "BSP",
+        "votes": 1272
+      }
+    ],
+    "winner": "Mano Thangaraj, T.",
+    "winner_votes": 87744,
+    "runner_up": "John Thankam, D.",
+    "runner_votes": 60859,
+    "margin": 26885
+  },
+  {
+    "constituency": "vilavancode",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Vijayadharani S",
+        "party": "INC",
+        "votes": 87473
+      },
+      {
+        "name": "Jayaseelan R",
+        "party": "BJP",
+        "votes": 58804
+      }
+    ],
+    "winner": "Vijayadharani S",
+    "winner_votes": 87473,
+    "runner_up": "Jayaseelan R",
+    "runner_votes": 58804,
+    "margin": 28669
+  },
+  {
+    "constituency": "killiyoor",
+    "year": 2021,
+    "candidates": [
+      {
+        "name": "Rajesh Kumar S",
+        "party": "INC",
+        "votes": 101541
+      },
+      {
+        "name": "Jude Dev K.V",
+        "party": "ADMK",
+        "votes": 46141
+      },
+      {
+        "name": "Peter H",
+        "party": "NTK",
+        "votes": 14571
+      },
+      {
+        "name": "Sivakumar V",
+        "party": "BSP",
+        "votes": 1596
+      },
+      {
+        "name": "Jayaraj E",
+        "party": "UNKNOWN",
+        "votes": 1444
+      }
+    ],
+    "winner": "Rajesh Kumar S",
+    "winner_votes": 101541,
+    "runner_up": "Jude Dev K.V",
+    "runner_votes": 46141,
+    "margin": 55400
+  }
+]
