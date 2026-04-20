@@ -1,60 +1,80 @@
 import os
-import numpy as np
+from functools import lru_cache
+
 import faiss
+import numpy as np
+import requests
+from dotenv import load_dotenv
 from groq import Groq
 from sentence_transformers import SentenceTransformer
-from dotenv import load_dotenv
-import requests
 
 load_dotenv()
 
-# Groq client
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
-# Embedding model
-embed_model = SentenceTransformer('all-MiniLM-L6-v2')
+def _cache_resource(fn):
+    try:
+        import streamlit as st  # type: ignore
 
-# Load FAISS index + docs
-index = faiss.read_index("index.faiss")
-docs = np.load("docs.npy", allow_pickle=True)
+        return st.cache_resource(show_spinner=False)(fn)
+    except Exception:
+        return lru_cache(maxsize=1)(fn)
 
 
-def get_news(query):
+@_cache_resource
+def _get_embed_model():
+    return SentenceTransformer("all-MiniLM-L6-v2")
+
+
+@_cache_resource
+def _get_index_and_docs():
+    index = faiss.read_index("index.faiss")
+    docs = np.load("docs.npy", allow_pickle=True)
+    return index, docs
+
+
+@_cache_resource
+def _get_groq_client():
+    api_key = os.getenv("GROQ_API_KEY")
+    if not api_key:
+        raise RuntimeError("GROQ_API_KEY is not set")
+    return Groq(api_key=api_key)
+
+
+def get_news(query: str):
+    api_key = os.getenv("NEWSDATA_API_KEY")
+    if not api_key:
+        return []
+
     url = "https://newsdata.io/api/1/news"
-    params = {
-        "apikey": "pub_640abaa8b413499584d45ba4465846ac",
-        "q": query,
-        "language": "en"
-    }
+    params = {"apikey": api_key, "q": query, "language": "en"}
 
-    res = requests.get(url, params=params)
+    res = requests.get(url, params=params, timeout=15)
+    res.raise_for_status()
     data = res.json()
 
     articles = []
-
     if "results" in data:
         for item in data["results"][:5]:
-            articles.append({
-                "title": item.get("title"),
-                "source": item.get("source_id"),
-                "link": item.get("link")
-            })
-
+            articles.append(
+                {
+                    "title": item.get("title"),
+                    "source": item.get("source_id"),
+                    "link": item.get("link"),
+                }
+            )
     return articles
 
-# ✅ REQUIRED FUNCTION
-def retrieve_context(query):
-    query_embedding = embed_model.encode([query], convert_to_numpy=True)
-    query_embedding = query_embedding.astype("float32")
 
-    distances, indices = index.search(query_embedding, k=3)
+def retrieve_context(query: str):
+    embed_model = _get_embed_model()
+    index, docs = _get_index_and_docs()
 
+    query_embedding = embed_model.encode([query], convert_to_numpy=True).astype("float32")
+    _, indices = index.search(query_embedding, k=3)
     return [docs[i] for i in indices[0]]
 
 
-# ✅ REQUIRED FUNCTION
-def generate_answer(query, context):
-
+def generate_answer(query: str, context):
     prompt = f"""
 You are a Tamil Nadu election analyst.
 
@@ -67,7 +87,7 @@ Return:
 - Runner-up
 - Runner Votes
 - Vote Margin
- Also give the latest news of election 2026
+
 Data:
 {context}
 
@@ -75,9 +95,8 @@ Question:
 {query}
 """
 
+    client = _get_groq_client()
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
-        messages=[{"role": "user", "content": prompt}]
+        model="llama-3.1-8b-instant", messages=[{"role": "user", "content": prompt}]
     )
-
     return response.choices[0].message.content

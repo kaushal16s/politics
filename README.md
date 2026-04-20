@@ -40,3 +40,28 @@ The project's pipeline operates in four major stages:
 ### 5. `app.py` (The Frontend Interface)
 - **Purpose:** Hosts the Streamlit application to render the visual UI and make the system interactive.
 - **How it works:** It provides the user input textbox and orchestrates calls to the functions within `rag.py`. It renders the LLM-generated answer, displays fetched news articles with links, and utilizes Streamlit's charting functionality to plot bar charts comparing the top candidates' votes.
+
+---
+
+## Streamlit Deployment (Local + Cloud)
+
+### Run locally
+
+1. Install deps:
+   - `pip install -r requirements.txt`
+2. Set env vars (PowerShell example):
+   - `$env:GROQ_API_KEY="..."`
+   - `$env:NEWSDATA_API_KEY="..."` (optional; without it, news will be skipped)
+3. Start Streamlit:
+   - `streamlit run streamlit_app.py`
+
+### Deploy on Streamlit Community Cloud
+
+1. Push this repo to GitHub (don’t commit `.env`).
+2. In Streamlit Cloud: **Create app** → select the repo → set **Main file path** to `streamlit_app.py` (or `app.py`).
+3. Add secrets in **App settings → Secrets**:
+   - `GROQ_API_KEY = "..."`
+   - `NEWSDATA_API_KEY = "..."` (optional)
+4. Ensure these files are included in the repo so the app can start:
+   - `index.faiss`
+   - `docs.npy`
