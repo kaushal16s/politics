@@ -11,6 +11,20 @@ from sentence_transformers import SentenceTransformer
 load_dotenv()
 
 
+def _get_secret(name: str):
+    value = os.getenv(name)
+    if value:
+        return value
+    try:
+        import streamlit as st  # type: ignore
+
+        if name in st.secrets:
+            return str(st.secrets[name])
+    except Exception:
+        pass
+    return None
+
+
 def _cache_resource(fn):
     try:
         import streamlit as st  # type: ignore
@@ -34,14 +48,14 @@ def _get_index_and_docs():
 
 @_cache_resource
 def _get_groq_client():
-    api_key = os.getenv("GROQ_API_KEY")
+    api_key = _get_secret("GROQ_API_KEY")
     if not api_key:
         raise RuntimeError("GROQ_API_KEY is not set")
     return Groq(api_key=api_key)
 
 
 def get_news(query: str):
-    api_key = os.getenv("NEWSDATA_API_KEY")
+    api_key = _get_secret("NEWSDATA_API_KEY")
     if not api_key:
         return []
 

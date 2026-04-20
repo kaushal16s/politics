@@ -17,7 +17,7 @@ if query:
         answer = generate_answer(query, context)
     except Exception as e:
         st.error(
-            "Failed to generate an answer. Make sure `GROQ_API_KEY` is set in your environment (or Streamlit secrets)."
+            "Failed to generate an answer. Set `GROQ_API_KEY` via Streamlit secrets (Cloud) or an environment variable (local)."
         )
         st.exception(e)
         st.stop()
